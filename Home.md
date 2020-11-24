@@ -2,4 +2,4 @@
 
 This here wiki is work in semi-progress. :)
 
-If you want to help out with system refer to this page: [[How To Help Out|How To Help Out]].
+If you want to help out with the system refer to this page: [[How To Help Out|How To Help Out]].
