@@ -1,1 +1,5 @@
 # Shadowrun5e FoundryVTT Wiki
+
+This here wiki is work in semi-progress. :)
+
+If you want to help out with system refer to this page: [[How To Help Out|How To Help Out]].
