@@ -19,7 +19,7 @@ While we can't provide a complete set of content like weapons, armor or general 
 Should you want to provide content, please create a Github issue and / or discuss your packs on the Discord. The easiest way of sharing content is to create and export a compendium pack.
 
 ## Translations
-There have been amazing community efforts regarding translating the system. All Translations are included with each system installation and can be found under _dist/locale_ with a folder and _JSON-file_ for each. **Please be careful when updating the system with changes made to files, since a system update will overwrite all changes made!**
+There have been amazing community efforts regarding translating the system. All Translations are included with each system installation and can be found under _dist/locale_ with a folder and _JSON-file_ for each. **Please be careful when updating the system with changes made to files, as a system update will overwrite all changes made!**
 
 Sometimes there is confusion about the difference between the _dist/locale_ and _locale_ directories. Both contain the same files. However for changes to appear only the _dist/locale_ files are relevant, while the _locale_ are used during development and copied over what's in _dist/locale_ later.
 
