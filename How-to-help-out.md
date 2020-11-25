@@ -27,7 +27,7 @@ Should you want to improve an existing translation you can edit the JSON-file, t
 
 For new languages without any existing translations you can either overwrite an existing language file until completion or add your language to the system.json file within the shadowrun5e system directory. Refer to the other languages defined there for reference, while using FoundryVTT language shorthands and names.
 
-## JavaScript development
+## Development
 The main development workflow uses a build system using npm and gulp with Github pull requests required for changes made. None of this is required for issues, content or translations described above! This process can be involved and should a step fail with errors please search the web first.
 
 Shadowrun5e uses Typescript, npm with gulp and git. Follow these installation manuals: 
