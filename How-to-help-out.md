@@ -47,6 +47,8 @@ There are multiple gulp tasks available to help development:
 * build => rebuild the system once, manually
 * link => See section below
 
+In general the application within FoundryVTT will use what's the build process puts into _dist/_, while most else isn't needed to function but only to provide sources.
+
 ### Linking the dev and system folder
 It's helpful, but not strictly necessary, to place your development folder separate from the FoundryVTT system folder as a system update will overwrite your development folder otherwise. This can be done with linking the two.
 
