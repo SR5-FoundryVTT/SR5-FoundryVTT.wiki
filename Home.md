@@ -3,7 +3,7 @@ The wiki is work in progress. Help is needed, see below :)
 ### Shadowrun5e foundry features
 Learn more about the Shadowrun5e foundry system and its features:
 - Manage your character and gear with the shadowrun [character sheet](https://github.com/smilligan93/SR5-FoundryVTT/wiki/Character-Sheet).
-- Quickly import your character into foundry with the [Chummer character import](https://github.com/smilligan93/SR5-FoundryVTT/wiki/Chummer-Character-Import) 
+- Quickly import your character into foundry with the [chummer character import](https://github.com/smilligan93/SR5-FoundryVTT/wiki/Chummer-Character-Import) 
 - Add predefined items to your character using the [item compendium](https://github.com/smilligan93/SR5-FoundryVTT/wiki/Item-Compendium-Import)
 - Speed up your game with [[Testing and Rolls|Testing-and-Rolls]]
 
