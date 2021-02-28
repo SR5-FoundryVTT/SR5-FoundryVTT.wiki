@@ -62,6 +62,7 @@ The matrix tab shows your currently equipped matrix device, its condition monito
 - Activating "Running Silent" adds a -2 to matrix rolls. 
 - Rolls are considered matrix roll if their limit is based on a matrix attribute.
 - Changing the active programs has currently no effect on the tests.
+- Pull typical matrix action like "Hack on the fly" from the compendium to your "Action" tab to speed up your game.
 
 ### Bio Tab
 In the Bio tab you can manage your characters metatype, description and the positive / negative qualities. 
@@ -75,6 +76,6 @@ In the Social tab, you can manage your SINs (including licenses), lifestyles and
 ### Misc Tab
 In the misc tab, you can import your character from chummer, manage your general character statistics and override modifiers.
 - The chummer import is described in the [chummer character importer](https://github.com/smilligan93/SR5-FoundryVTT/wiki/Chummer-Import) section
-- Mark your character as Awakened or Emerged 
-- Select the attribute for drain resist test (will be used with willpower)
+- Mark your character as Awakened or Emerged.
+- Select the attribute for drain resist test (will be used in combination with willpower for tests).
 - Add modifiers for various statistics like initiative, limits etc.
