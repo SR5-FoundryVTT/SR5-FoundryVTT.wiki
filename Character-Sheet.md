@@ -5,7 +5,7 @@ Before we go into details about each section, here are some general tipps for us
 - Most entries of the character sheet are clickable and will allow you to roll a test (like skills, weapons etc.). If a list entry has an icon, click on the icon to perform the test. If the entry does not have an associated action, it will simply post its data to the chat for everyone to see (e.g. a SIN). To learn more about tests, see the [Testing and Rolls section](https://github.com/smilligan93/SR5-FoundryVTT/wiki/Testing-and-Rolls)
 - Reset a condition monitor or other similiar "counter" by right clicking on it.
 - To quickly get your character data in, check out the [chummer character importer](https://github.com/smilligan93/SR5-FoundryVTT/wiki/Chummer-Import)
-- To add predefined items, check out the compendium importer
+- To add predefined items, check out the [item compendium](https://github.com/smilligan93/SR5-FoundryVTT/wiki/Item-Compendium-Import)
 - To add dice pool modifiers, check the "Misc" tab.
 
 ### Header section
