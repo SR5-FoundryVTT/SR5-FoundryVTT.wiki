@@ -1,5 +1,5 @@
 # How to help out
-There is multiple ways of helping to improve the Shadowrun5e FoundryVTT System that don't include straight up JavaScript development:
+There are multiple ways of helping to improve the Shadowrun5e FoundryVTT System that don't include straight up JavaScript development:
 * Report Issues / Enhancements
 * Content
 * Translations
@@ -11,7 +11,7 @@ All changes and improvements made will be attributed to the community members in
 The FoundryVTT application folders can be found by opening the context menu on a running Foundry taskbar symbol (Windows) and using the 'Browse User Content' entry.
 
 ## Issues / Enhancements
-Discussion of issues and enhancements on the FoundryVTT Discord server is a valid way to help improve the system, yet as soon as a discussion get's concrete it's more efficient to create [Github issues](https://github.com/smilligan93/SR5-FoundryVTT/issues) allowing for better tracking of remaining problems and todos. Please search the issues / enhancements there for existing entries and comment on them, should they match up.
+Discussion of issues and enhancements on the FoundryVTT Discord server is a valid way to help improve the system, yet as soon as a discussion gets concrete it's more efficient to create [Github issues](https://github.com/smilligan93/SR5-FoundryVTT/issues) allowing for better tracking of remaining problems and todos. Please search the issues / enhancements there for existing entries and comment on them, should they match up.
 
 ## Content
 While we can't provide a complete set of content like weapons, armor or general gear, due to licensing considerations, there is the possibility for content that isn't copied from the rulebooks to be included with the system. These can include custom templates for NPCs, grunts or roletables for whatever comes to mind. Please keep in mind that content that is copied by name most likely can't be included, no matter how iconic it might be. Also consider not including any icons, pictures or avatars without allowed usage of the original creator.
