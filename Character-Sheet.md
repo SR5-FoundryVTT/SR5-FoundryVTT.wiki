@@ -4,9 +4,9 @@ The character sheets allows you to manage your character. It is divided in sever
 Before we go into details about each section, here are some general tipps for using the sheet.
 - Most entries of the character sheet are clickable and will allow you do to roll a test (like skills, weapons etc.). If a list entry has an icon, click on the icon to perform the test. If the entry does not have an associated action, it will simply post its data to the chat for everyone to see (like a SIN). To learn more about tests, see the [Testing and Rolls section](https://github.com/smilligan93/SR5-FoundryVTT/wiki/Testing-and-Rolls)
 - Right clicking typically deselects a condition monitor or other similiar "counter"
-- If you want to quickly get your character data in, check out the [chummer character importer](https://github.com/smilligan93/SR5-FoundryVTT/wiki/Chummer-Import)
-- If you want to add predefined items, check out the compendium importer
-- If you want to add modifiers, check the "Misc" tab.
+- To quickly get your character data in, check out the [chummer character importer](https://github.com/smilligan93/SR5-FoundryVTT/wiki/Chummer-Import)
+- To add predefined items, check out the compendium importer
+- To add dice pool modifiers, check the "Misc" tab.
 
 ### Header section
 The header shows basic information about your character. All fields in this section are auto calculated from your characters stats / gear. 
