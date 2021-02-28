@@ -1,34 +1,34 @@
-The character sheets allows you to manage your character. It is divided in several sections which are described in detail below. The sheet calculates a lot of things automatically for you, however you are still able to override those things using the modifiers in the misc tab. 
+The character sheets allows you to manage your character. It is divided in several sections which are described in detail below. The sheet calculates a lot of things automatically for you, however you are still able to override these statistics using the modifiers in the "Misc" tab. 
 
 ### General tips
 Before we go into details about each section, here are some general tipps for using the sheet.
-- Most entries of the character sheet are clickable and will allow you do to roll a test (like skills, weapons etc.). If a list entry has an icon, click on the icon to perform the test. If the entry does not have an associated action, it will simply post its data to the chat for everyone to see (like a SIN). To learn more about tests, see the [Testing and Rolls section](https://github.com/smilligan93/SR5-FoundryVTT/wiki/Testing-and-Rolls)
-- Right clicking typically deselects a condition monitor or other similiar "counter"
+- Most entries of the character sheet are clickable and will allow you to roll a test (like skills, weapons etc.). If a list entry has an icon, click on the icon to perform the test. If the entry does not have an associated action, it will simply post its data to the chat for everyone to see (e.g. a SIN). To learn more about tests, see the [Testing and Rolls section](https://github.com/smilligan93/SR5-FoundryVTT/wiki/Testing-and-Rolls)
+- Reset a condition monitor or other similiar "counter" by right clicking on it.
 - To quickly get your character data in, check out the [chummer character importer](https://github.com/smilligan93/SR5-FoundryVTT/wiki/Chummer-Import)
 - To add predefined items, check out the compendium importer
 - To add dice pool modifiers, check the "Misc" tab.
 
 ### Header section
-The header shows basic information about your character. All fields in this section are auto calculated from your characters stats / gear. 
+The header section shows basic information about your character. All fields in this section are auto calculated from your characters stats / gear. 
 - Change your characters mugshot by clicking on the image.
-- Left click on the physical or stun track to add damage (right click to remove it). Wound penalties will be automatically applied to your checks. - If all boxes of physical track are full, the overflow track will be shown. 
-- Clicking on the stun or physical track label will allow you do to a healing check.
-- You can select your initiative mode on the right side. Initiative is automatically rolled for you at the start of the combat. You cannot roll it manually at the moment. If you select the little circle, edge will be used for the initiative roll.
+- Add damage by left clicking on the physical or stun track (right click to remove it). Wound penalties will be automatically applied to your checks. - If all boxes of physical track are full, the overflow track will be shown. 
+- Perform heal tests by clicking on the physical or stun label.
+- Select your initiative mode (meat, astral, matrix) on the right side. Initiative is automatically rolled for you at the start of the combat. You cannot roll it manually at the moment. If you select the little circle, edge will be used for the initiative roll.
 - Keep track of your remaining edge with the edge counter. You can do an edge test by clicking on the label.
-- You can roll general attribute based tests by clicking on the respective label (e.g. judge intentions)
+- Perform general attribute based tests by clicking on the respective label (e.g. judge intentions)
 - You can also roll defense, armor and soaks tests from here. The armor value is calculated from the equipped gear. 
 - If you marked your character as Awakened or Emerged in the misc tab, you can also roll Drain tests from here.
 - The dice symbol will allow you to do a general test
 - Double clicking the top bar will minimize the sheet. Useful if you have multiple characters to manage.
 
 ### Actions Tab
-In this tab, you can configure custom actions which are frequently coming up but not covered by the character sheet. 
+In the actions tab, you can configure custom actions which are frequently coming up but not covered by the character sheet. 
 - After adding an action, click on the image in front of the entry to trigger them. 
 - You can add predefined actions from the compendium packs. 
 - You can drag and drop actions to your macro bar for quick access.
 
 ### Skills tab
-In the skill tab you can roll attribute and skill tests. 
+In the skills tab you can roll attribute and skill tests. 
 - Do an attribute or skill test by clicking on the text. Skills with rating 0 will automatically default.
 - Below the attribute name on the left side is the permanent attribute value. Use the box on the right for temporary modifications of the value.
 - There is currently no way to increase an attribute and **not** have it affect the limit
@@ -48,30 +48,33 @@ Weapons can receive modifications for recoil, precision and dice pool. These wil
 
 In order to fire a weapon, simply click on the icon on the left of the weapon name. If you selected a target on the canvas (right click on the target token as a player), it will trigger the firing workflow and let`s your opponent roll the appropriate defense and soak tests. 
 
+You can drag and drop weapons to the macro bar for quick access.
+
 ### Magic Tab
-- Only shows if actor is set as Awakened
-- Powers and Spells are displayed here.
-- Rolls similar to Gear
+The magic tab allows you to manage adept powers and spells. It is only shown, when your character is set to "Awakened" in the "Misc" tab. 
+- Cast spells by clicking on the icon to the left of the spell text. 
+- Adapt powers often do not automatically influence your characters statistics. Use the modifiers in the "Misc" tab instead.
 
 ### Matrix Tab
-- Hot Sim changes the matrix initiative and adds a +2 to "matrix rolls"
-- Running Silent adds a -2 to "matrix rolls"
-  - determines if it's a matrix roll by the limit
+The matrix tab shows your currently equipped matrix device, its condition monitor, matrix attributes and the available programs. If all data fields are empty, you first have to equip a device in the "Gear" tab. 
+- The available matrix attributes are pulled from your device statistics.
+- Activating "Hot Sim" changes the matrix initiative and adds a +2 to all matrix rolls.
+- Activating "Running Silent" adds a -2 to matrix rolls. 
+- Rolls are considered matrix roll if their limit is based on a matrix attribute.
+- Changing the active programs has currently no effect on the tests.
 
 ### Bio Tab
-- Metatype can be input here (no impact on the sheet)
-- Description is underneath
-
-#### Qualities
-- Has actions on the items
-- Rolls similar to Gear
+In the Bio tab you can manage your characters metatype, description and the positive / negative qualities. 
+- Changing the metatype has no affect on the sheet.
+- Qualities typically do not automatically influence your characters statistics. Use the modifiers in the "Misc" tab instead.
+- You can associate actions with your qualities, e.g. if they require certain tests (see action tab for more information). 
 
 ### Social Tab
-- SIN, Lifestyles, and Contacts
-- Rolls similar to Gear
+In the Social tab, you can manage your SINs (including licenses), lifestyles and contacts.
 
 ### Misc Tab
-- A lot of the sheet auto-calculates things, overrides can be found in the Misc tab
-- Chummer Import - See Chummer Import section
-- Awakened and Emerged can be selected in Misc Tab
-- Drain resist can be selected there as well, any attribute can be selected (combines with willpower)
+In the misc tab, you can import your character from chummer, manage your general character statistics and override modifiers.
+- The chummer import is described in the [chummer character importer](https://github.com/smilligan93/SR5-FoundryVTT/wiki/Chummer-Import) section
+- Mark your character as Awakened or Emerged 
+- Select the attribute for drain resist test (will be used with willpower)
+- Add modifiers for various statistics like initiative, limits etc.
