@@ -1,6 +1,6 @@
-Actions let you set up tests that come up repeatedly in your game but that are not covered by the charsheet. Once you have created the action you can trigger them with a simple click from the 'Actions' tab in your charsheet. 
+Actions let you configure tests that come up repeatedly in your game and are not covered by the charsheet. Once you have created the action you can trigger it with a simple click from the 'Actions' tab in your charsheet. 
 
-Shadowrun foundry comes with a pack of several preconfigured actions, that you can use in your game. Here is how you can add the action from a pack to your character.
+The Shadowrun foundry system comes with a pack of several preconfigured actions, that you can use in your game. Here is how you can add the action from a pack to your character and then use it.
 
 ### Adding and using an action from an action pack to your game
 - Open the packs section in foundry
@@ -10,4 +10,3 @@ Shadowrun foundry comes with a pack of several preconfigured actions, that you c
 
 ### Creating your own packs
 If you would like to create your own action packs, please check the [How to help](https://github.com/smilligan93/SR5-FoundryVTT/wiki/How-to-help-out#content) section.
-
