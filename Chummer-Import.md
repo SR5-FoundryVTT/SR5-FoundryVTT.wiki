@@ -1,4 +1,3 @@
-## Chummer Import
 The Chummer Import should be considered Experimental. The importer itself is found in the 'Misc' tab on the character sheet.
 
 ### A few rules to follow
