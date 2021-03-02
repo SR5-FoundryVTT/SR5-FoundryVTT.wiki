@@ -1,4 +1,3 @@
-# How to help out
 There are multiple ways of helping to improve the Shadowrun5e FoundryVTT System that don't include straight up JavaScript development:
 * Report Issues / Enhancements
 * Content
