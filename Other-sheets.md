@@ -3,7 +3,7 @@ In addition to the standard character sheet, there are several more specialized 
 This page explains in more details the features of the various specialized sheets. For general information on how to use sheets, check out the [character sheet](https://github.com/smilligan93/SR5-FoundryVTT/wiki/Character-Sheet) section.
 
 ### Vehicle sheet
-Use the vehicle sheet to keep track of a single vehicle or drone. Here are some important features of the sheet:
+Use the vehicle sheet to keep track of a single vehicle or drone.
 - In the header section you can set the vehicle attributes and trigger vehicle specific actions like drone perception etc. 
 If your vehicle has the correct skill for the check, it will automatically use the skill for the test. Note: You have to set the skill value manually, autosofts are not supported. In case of Evasion autosoft, use the 'Misc' tab to add a bonus to Defense checks.
 - You can choose if this is a vehicle or drone in the 'Vehicle' tab. The condition monitor will be calculated accordingly.
@@ -12,13 +12,13 @@ If your vehicle has the correct skill for the check, it will automatically use t
 - Currently there is no way to import a vehicle from chummer or to add it from the item compendium.
 
 ### Spirit sheet
-Use the spirit sheet to keep track of a single critter. Here are some important features of the sheet:
+Use the spirit sheet to keep track of a single critter.
 - In the header section you can keep track of the remaining services
 - In the 'Skills' tab you can choose the type and force of your spirit. All stats will be calculated automatically for you. 
 - In the 'Critter powers' tab you can manage the critter powers and associate actions with them.
 
 ### Critter sheet
-Use the critter sheet to keep track of a single critter. Here are some important features of the sheet:
+Use the critter sheet to keep track of a single critter. 
 - You can manage the special powers of your critter in the 'Critter powers' tab. Otherwise this sheet is very similiar to a normal actor sheet.
 
 ### Sprite sheet
