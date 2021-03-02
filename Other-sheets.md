@@ -13,12 +13,13 @@ If your vehicle has the correct skill for the check, it will automatically use t
 
 ### Spirit sheet
 Use the spirit sheet to keep track of a single critter. Here are some important features of the sheet:
-- In the sheet you can choose the type and force of your spirit. All stats will be calculated automatically for you. 
+- In the header section you can keep track of the remaining services
+- In the 'Skills' tab you can choose the type and force of your spirit. All stats will be calculated automatically for you. 
+- In the 'Critter powers' tab you can manage the critter powers and associate actions with them.
 
 ### Critter sheet
 Use the critter sheet to keep track of a single critter. Here are some important features of the sheet:
-- You can manage the special powers of your critter in the 'Critter powers' tab.
-
+- You can manage the special powers of your critter in the 'Critter powers' tab. Otherwise this sheet is very similiar to a normal actor sheet.
 
 ### Sprite sheet
 Use the sprite sheet to keep track of a single sprite. 
