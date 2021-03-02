@@ -1,4 +1,4 @@
-Shadowrun5e for Foundry helps you simplify and speed up your combat encounters with combat flows. This page goes through some typical examples to get you started. Of course you do not have to use these flows, they just make your life easier. If you just want to do some basic tests and rolls, check out the [[testing and rolls|Testing-and-Rolls]] section instead.
+Shadowrun5e for Foundry helps you simplify and speed up your combat encounters with the combat tracker and combat flows. This page goes through some typical examples to get you started. Of course you do not have to use these features, they just make your life easier. If you just want to do some basic tests and rolls, check out the [[testing and rolls|Testing-and-Rolls]] section instead.
 
 ### Combat tracker
 The combat tracker helps you keep track of the initiative of all combat participants. 
@@ -13,7 +13,7 @@ A few things to note:
 - Wound penalties will only be applied at the beginning of the next combat round. You have to manually adjust initiative for the current combat round (see above)
 
 ### The weapon firing flow
-You can greatly improve your shadowrun experience by using the automated firing weapon flow. Here is how you use it:
+The weapon firing flow helps you with attacking, dodging and soaking. Here is how you use it:
 
 - First make sure that the characters are correctly set up with weapons, ammo / mods and of course armor (see the [[character sheet|Character-sheet] section for details). 
 - Next select the target token that you want to hit (by right clicking on it on the scene). 
@@ -24,7 +24,7 @@ You can greatly improve your shadowrun experience by using the automated firing 
 - If you want to apply the damage, click on the damage value in the chat card and apply the damage to the character.
 
 ### The casting combat spells flow
-Casting combat spells is very similiar to using weapons. Here is how you use it: 
+The combat casting flows helps you with spellcasting, resisting drain, defending against spells and soaking. Here is how you use it: 
 
 - Make sure that you have set up your spell correctly. For example if you want to cast a fire ball, it is important that the spell is configured to 'combat'/ 'indirect' and the opposed test is set to 'defense'. The system will then determine that this is a combat spell and determine the armor piercing value automatically from the force of the spell. 
 - Select a target (see above)
