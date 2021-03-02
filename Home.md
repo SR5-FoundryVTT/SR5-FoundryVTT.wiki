@@ -2,12 +2,12 @@ The wiki is work in progress. Help is needed, see below :)
 
 ### Shadowrun5e foundry features
 Learn more about the Shadowrun5e foundry system and its features:
-- Manage your character and gear with the shadowrun [character sheet](https://github.com/smilligan93/SR5-FoundryVTT/wiki/Character-Sheet).
-- Quickly import your character into foundry with the [chummer character import](https://github.com/smilligan93/SR5-FoundryVTT/wiki/Chummer-Character-Import) 
-- Add predefined items to your character using the [item compendium](https://github.com/smilligan93/SR5-FoundryVTT/wiki/Item-Compendium-Import)
-- Add preconfigured [actions](https://github.com/smilligan93/SR5-FoundryVTT/wiki/Action-packs) to your character sheet to simplify tests that come up frequently.
-- Speed up your game with [[Testing and Rolls|Testing-and-Rolls]] features.
-- Manage vehicles, spirits, critters and sprites in a [[specialized sheet|Other sheets]]
+- Manage your character and gear with the shadowrun [[character sheet|Character-Sheet]].
+- Manage your vehicles, spirits, critters and sprites in [[specialized sheets|Other sheets]]
+- Speed up your game with [[Testing and Rolls|Testing-and-Rolls]] features as well as combat workflows.
+- Quickly import your character into foundry with the [[chummer character import|Character-Import]]
+- Add predefined items to your character using the [[item compendium|Item-compendium-import]]
+- Add preconfigured [[actions|action-packs]] to your character sheet to simplify tests that come up frequently.
 
 ### Helping out
 Here is how you can help us :)
