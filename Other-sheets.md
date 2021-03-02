@@ -4,9 +4,11 @@ This page explains in more details the features of the various specialized sheet
 
 ### Vehicle sheet
 Use the vehicle sheet to keep track of a single vehicle or drone. Here are some important features of the sheet:
-- In the header section you can choose if this is a vehicle or drone. The condition monitor will be calculated accordingly.
-- In the 'Misc' tab you can set who is driving the vehicle (autonomous, rigged..). At the moment this is only useful for bookkeeping, meaning it has no influence on tests.
-- Currently there is no way to import a vehicle from chummer or to add it from the item compendium. 
+- In the header section you can set the vehicle attributes and trigger vehicle specific actions like drone perception etc. Autosofts are currently not supported.
+- You can choose if this is a vehicle or drone in the 'Vehicle' tab. The condition monitor will be calculated accordingly.
+- You can set who is driving the vehicle (autopilot, rigged..) in the 'Vehicle' tab. At the moment this is only useful for bookkeeping, meaning it has no influence on tests.
+- You can equip & use weapons in the 'Gear' tab. Vehicle mods are currently not supported.
+- Currently there is no way to import a vehicle from chummer or to add it from the item compendium.
 
 ### Spirit sheet
 Use the spirit sheet to keep track of a single critter. Here are some important features of the sheet:
