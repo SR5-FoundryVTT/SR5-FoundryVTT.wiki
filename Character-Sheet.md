@@ -19,7 +19,7 @@ The header section shows basic information about your character. All fields in t
 - Keep track of your remaining edge with the edge counter. You can do an edge test by clicking on the label.
 - Perform general attribute based tests by clicking on the respective label (e.g. judge intentions)
 - You can also roll defense, armor and soaks tests from here. The armor value is calculated from the equipped gear. 
-- If you marked your character as Awakened or Emerged in the misc tab, you can also roll Drain tests from here.
+- If you marked your character as Awakened or Emerged in the misc tab, you can also roll Drain / Fade tests from here.
 - The dice symbol will allow you to do a general test
 - Double clicking the top bar will minimize the sheet. Useful if you have multiple characters to manage.
 
@@ -65,6 +65,7 @@ The matrix tab shows your currently equipped matrix device, its condition monito
 - Rolls are considered matrix roll if their limit is based on a matrix attribute.
 - Changing the active programs has currently no effect on the tests.
 - Pull typical matrix action like "Hack on the fly" from the compendium to your "Action" tab to speed up your game.
+- If you marked your character as "Emerged" on the "Misc" tab, you can manage your complex forms here.
 
 ### Bio Tab
 In the Bio tab you can manage your characters metatype, description and the positive / negative qualities. 
