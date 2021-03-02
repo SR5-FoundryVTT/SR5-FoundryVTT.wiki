@@ -1,4 +1,6 @@
-The character sheets allows you to manage your character. It is divided in several sections which are described in detail below. The sheet calculates a lot of things automatically for you, however you are still able to override these statistics using the modifiers in the "Misc" tab. 
+The character sheets allows you to manage your character. It is divided in several sections which are described in detail below. The sheet calculates a lot of things automatically for you, however you are still able to override these statistics for total control (see the "Misc" tab description). 
+
+![The character sheet](https://github.com/smilligan93/SR5-FoundryVTT/blob/master/.github/screenshots/CharacterSheet.jpg)
 
 ### General tips
 Before we go into details about each section, here are some general tipps for using the sheet.
