@@ -22,7 +22,7 @@ Use the critter sheet to keep track of a single critter.
 - You can manage the special powers of your critter in the 'Critter powers' tab. Otherwise this sheet is very similiar to a normal actor sheet.
 
 ### Sprite sheet
-Use the sprite sheet to keep track of a single sprite. 
+Use the sprite sheet to keep track of a single sprite. Make sure you mark the Sprite as "Emerged" in the "Misc" tab to manage its complex forms.
 
 
 
