@@ -8,15 +8,17 @@ Use the vehicle sheet to keep track of a single vehicle or drone. Here are some 
 - In the 'Misc' tab you can set who is driving the vehicle (autonomous, rigged..). At the moment this is only useful for bookkeeping, meaning it has no influence on tests.
 - Currently there is no way to import a vehicle from chummer or to add it from the item compendium. 
 
+### Spirit sheet
+Use the spirit sheet to keep track of a single critter. Here are some important features of the sheet:
+- In the sheet you can choose the type and force of your spirit. All stats will be calculated automatically for you. 
+
 ### Critter sheet
 Use the critter sheet to keep track of a single critter. Here are some important features of the sheet:
 - You can manage the special powers of your critter in the 'Critter powers' tab.
 
+
 ### Sprite sheet
 Use the sprite sheet to keep track of a single sprite. 
 
-### Spirit sheet
-Use the spirit sheet to keep track of a single critter. Here are some important features of the sheet:
-- In the sheet you can choose the type and force of your spirit. All stats will be calculated automatically for you. 
 
 
