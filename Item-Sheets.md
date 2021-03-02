@@ -1,6 +1,8 @@
 ## Item Sheet
 Items in Foundry is anything that isn't an "actor" -- this includes spells, adept powers, Lifestyles, etc.
 
+![](https://github.com/smilligan93/SR5-FoundryVTT/blob/master/.github/screenshots/Weapon.jpg)
+
 ![alt text](https://raw.githubusercontent.com/smilligan93/SR5-FoundryVTT/master/screenshots/Weapon.jpg)
 ### Description Tab
 - Basic information and description about the item
