@@ -5,7 +5,7 @@ Learn more about the Shadowrun5e foundry system and its features:
 - Manage your character and gear with the shadowrun [[character sheet|Character-Sheet]].
 - Manage your vehicles, spirits, critters and sprites in [[specialized sheets|Other sheets]]
 - Speed up your game with [[Testing and Rolls|Testing-and-Rolls]] features as well as combat workflows.
-- Quickly import your character into foundry with the [[chummer character import|Character-Import]]
+- Quickly import your character into foundry with the [[chummer character import|Chummer-Character-Import]]
 - Add predefined items to your character using the [[item compendium|Item-compendium-import]]
 - Add preconfigured [[actions|action-packs]] to your character sheet to simplify tests that come up frequently.
 
