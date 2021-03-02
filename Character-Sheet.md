@@ -79,3 +79,4 @@ In the misc tab, you can import your character from chummer, manage your general
 - Mark your character as Awakened or Emerged.
 - Select the attribute for drain resist test (will be used in combination with willpower for tests).
 - Add modifiers for various statistics like initiative, limits etc.
+- You can also mark a character as a 'Grunt'. Grunts only have a combined health track instead of a separate stun and physical track to make managing them during combat simpler for you.
