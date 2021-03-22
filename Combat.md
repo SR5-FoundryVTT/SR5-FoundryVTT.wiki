@@ -8,7 +8,8 @@ To start an encounter, first place all actor tokens that you want in the combat 
 A few things to note:
 - If you right click an entry in the combat tracker, you can manually set the initiative value
 - The initiative is calculated based on the characters stats and the selected perception in the char sheet (meatspace, astral, matrix..)
-- Only the GM can roll initiative at the moment
+- GM initiative rolls will either affect only NPCs or all actors (depends on the system setting for it)
+- Should an actor enter combat or reroll initiative after the first initiative pass their resulting score will be reduced
 - If you select full defense or a similiar option, the initiative is automatically reduced
 - Wound penalties will only be applied at the beginning of the next combat round. You have to manually adjust initiative for the current combat round (see above)
 
