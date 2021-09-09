@@ -1,5 +1,3 @@
-# Active Effects and shadowrun5e
-
 It's strongly recommended to use the [Autocomplete Inline Properties](https://foundryvtt.com/packages/autocomplete-inline-properties] module, to directly see what data fields there are and what kind of values they contain.
 
 With the AIP module installed it's a lot easier to find what you'd like to modify, yet the way active effects in shadowrun5e and FoundryVTT systems in general work, is still a rather technical and to find the wanted value might take a bit of time.
