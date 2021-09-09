@@ -6,7 +6,7 @@ Generally, you can add an effect to an actor by either
 * manually creating it on the actor, either as passive or temporary or
 * creating an item with an active effect, set to transfer to the actor, and giving it to an actor, adding the effect in the process.
 
-Also generally, avoid the .value fields for now, since they often are overwritten by system and won't show added effects on them.
+Also generally, avoid the .value fields for now, since they often are overwritten by the system and won't show added effects on them.
 
 ## An example
 
