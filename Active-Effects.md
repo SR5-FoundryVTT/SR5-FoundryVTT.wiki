@@ -1,7 +1,7 @@
 **Note:** The text below is only valid for the 0.7.20 release and above. Should you happen uppon it before that version, it's content won't help.
 
 ### What's an Active Effect?
-Active Effects allow you to change actor values dynamically depending on what active effect are enabled. Want to change an attribute whenever some cyberware is equipped? That's how to do it.
+Active Effects allow you to change actor values dynamically depending on what active effects are enabled. Want to change an attribute whenever some cyberware is equipped? That's how to do it.
 
 It's strongly recommended to use the [Autocomplete Inline Properties](https://foundryvtt.com/packages/autocomplete-inline-properties] module. Doing so will allow to directly see data fields and their corresponding values and also greatly help with traversel of it.
 
