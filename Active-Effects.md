@@ -25,12 +25,12 @@ example active effect attribute keys:
 * data.skills.active.arcana
 * data.limits.physical
 
-### Override
+#### Override
 The override mode has been heavily modified from other systems and supports the same value type as the modify mode (must contain a mod field).
 The override mode will keep the targeted value as is but override it's calculation by what's defined as it's effect value. It will also be visible in the calculation overview of a value, where it will show the actual total crossed out and the override value as the new total. No values are changed by this.
 Should you define multiple override effects on the same value, only the last on applied will take effect.
 
-### Other modes
+#### Other modes
 The default modes FoundryVTT provides for it's active effects are kept as is. For explanation on how they work, others on YouTube and other plattforms have provided great tutorials.
 
 ### Actor data structure
