@@ -38,21 +38,11 @@ The default modes FoundryVTT provides for it's active effects are kept as is. Fo
 If you can't find what you're looking for, check if a global modifier for it exists.
 Some values contain temp fields, that can be modified by active effects.
 
-#### Attributes
 data.attributes.<attributeName> contains all attributes.
-
-#### Skills
 data.skills.active.<skillName> contains all active skills. 
 Custom skills will be shown with a random. To see the name of the custom skill you'll have to look into it's name field.
-
-### Limits
 data.limits.<limitName> contains all limits.
-
-#### Global modifiers
 data.modifiers contains all global modifiers and can be directly modified.
-
-#### Armor
-Use the global modifier field data.modifiers.armor
 
 #### Success test pools
 Currently only skill pools can be modified, while specific test categories (social tests, matrix tests, ...) can't.
