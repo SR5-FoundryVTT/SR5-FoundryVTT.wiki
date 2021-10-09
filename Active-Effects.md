@@ -39,7 +39,7 @@ If you can't find what you're looking for, check if a global modifier for it exi
 Some values contain temp fields, that can be modified by active effects.
 
 * data.attributes.<attributeName> contains all attributes.
-* data.skills.active.<skillName> contains all active skills. Custom skills will be shown with a random. To see the name of the custom skill you'll have to look into it's name field.
+* data.skills.active.<skillName> contains all active skills. Custom skills will be shown with a random ID. To see the actual custom name of the skill traverse into it and read it's name field.
 * data.limits.<limitName> contains all limits.
 * data.modifiers contains all global modifiers and can be directly modified.
 
