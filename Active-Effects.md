@@ -20,7 +20,7 @@ For most use cases these modes should be used:
 This custom mode of the system allows to either add a modifier to a value or add directly to it if a modifier can't be applied.
 If the value choosen contains a mod field the system will automatically add you're effect to the calculation overview that's shown when hovering over some values (try attributes).
 It doesn't matter if a general value as a whole or any of it's fields are choosen; the modify mode will always behave the same and not override whatever field is defined.
-Should you provide a value without a mod field to the modify mode it will fall back to the add mode.
+Should you provide a value without a mod field the modify mode it will fall back to using the add mode.
 
 example active effect attribute keys:
 * data.attributes.body
