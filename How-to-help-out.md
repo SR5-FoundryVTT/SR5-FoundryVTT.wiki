@@ -30,6 +30,8 @@ For new languages without any existing translations you can either overwrite an 
 Check the README-DEV.md for a quick guide for sr5e system developement.
 
 ## Undocumented features
+These are working features that aren't documented and / or not very visible in game.
+
 - ammo reloading and how it affects ammo on items (and not on characters)
 - How to use hosts
 - How to use IC
