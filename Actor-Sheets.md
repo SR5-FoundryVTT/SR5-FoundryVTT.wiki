@@ -1,4 +1,4 @@
-In Foundry, characters are represented by Actors. An Actor includes all the data relevant to that character. SR5 provides five different kinds of actors: Character, Spirit, Sprite, Vehicle/Drone, and IC. There is a sixth type, Critter, but it is primarily a legacy hold over; the Character type actor has all the same functionality and more.
+In Foundry, characters are represented by Actors. An Actor includes all the data relevant to that character. SR5 provides five different kinds of actors: Character, Spirit, Sprite, Vehicle/Drone, and IC. There is a sixth type, Critter, but it is primarily a legacy hold over; the Character type Actor has all the same functionality and more.
 
 The Actor sheet allows you to manage a character. It is divided in several sections which are described in detail below. The sheet calculates a lot of things automatically, however you are still able to override these statistics for total control (see [Active Effects](https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/wiki/Active-Effects) and the "Misc" tab description). 
 
@@ -121,6 +121,6 @@ The Misc tab collects functions that don't fit in anywhere else.
   * If "NPC" is off, it has no immediate mechanical benefit.
   * If "NPC" is on, it applies the basic metatype stat adjustments. This is useful for applying quick adjustments, assuming you enter all your NPCs as if they were human.
 * **Restore Default Skills** unhides any standard skills deleted from the Skills tab. Custom skills will not be restored; once they're deleted, they're gone.
-* **New Run Reset** clears the actor's Stun, Physical, and Matrix Condition monitors and restores it's Edge.
+* **New Run Reset** clears the character's Stun, Physical, and Matrix Condition monitors and restores it's Edge.
 * **Situational Modifers** displays the modifiers set at the scene level. They're read-only here.
 * **Modifiers** allows access to a large number of values that affect a character in play. Be aware that anything adjusted by an [Active Effect](https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/wiki/Active-Effects) cannot be modified here. The text fields may allow you to input changes, but they'll be ignored.
