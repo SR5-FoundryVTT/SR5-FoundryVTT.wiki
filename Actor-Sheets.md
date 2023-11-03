@@ -16,6 +16,16 @@ Before getting into details about each section of the Character Actor sheet, her
 * Double clicking the top bar will minimize the sheet. Useful if you have multiple characters to manage.
 * To add ad hoc dice pool modifiers without using [Active Effects](https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/wiki/Active-Effects), check the "Misc" tab.
 
+## Embedded Items
+Most tabs on an Actor sheet can have embedded [Items](https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/wiki/Item-Sheets). These Items function in generally similar ways.
+* Clicking an Item's icon will prompt a Test using that item (if it has a Test configured), otherwise it behaves as CTRL+Click.
+  * SHIFT-Click will trigger a roll without prompting for details.
+  * CTRL-Click will send the items description and details to chat without rolling.
+* These items can be altered in place via three small buttons to the right of the name.<br />![The Three Seashells in SR5 v0.14.1 under FVTT v10.312](https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/assets/21128724/6481493e-6bd6-4800-a2be-74af352e701f)
+  * The page-with-folded-corner opens the PDF or web reference embedded in the item.
+  * The pencil-on-paper edits the item.
+  * The trash-can deletes the item.
+
 # Character Actor Sheets
 ## Header
 The header section appears regardless of the tab selected and shows basic information about the character. All fields in this section (except the sprint bonus) are auto calculated from the characters stats and gear. 
@@ -31,21 +41,30 @@ The header section appears regardless of the tab selected and shows basic inform
 * The dice button in the middle will roll an ad hoc Test with arbitrary parameters.
 
 ## Actions Tab
-In the Actions tab, you can create and configure custom [Action Items](https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/wiki/Item-Sheets) for tasks that frequnetly come up but are not covered by other sections of the character sheet. 
-- After adding an Action Item (either by pressing "+ Add") or dragging it to a character from a Compendium or sidebar directory, click on the image in front of the entry to trigger them. 
-- You can also drag and drop Actions to your macro bar for quick access.
+In the Actions tab, you can create and configure embedded [Action Items](https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/wiki/Item-Sheets) for tasks that frequnetly come up but are not covered by other sections of the character sheet. 
+* After adding an Action Item (either by pressing "+ Add") or dragging it to a character from a Compendium or sidebar directory, click on the image in front of the entry to trigger them. 
+* You can also drag and drop Actions to your macro bar for quick access.
 
 ## Skills Tab
-In the Skills tab you can roll Attribute Tests and Skill Tests.
-- The character's three Inherent Limits (plus Astral Limit for Awakened) show at the top. Hovering the
-- Clicking on the text will prompt for a roll. Do an attribute or skill test by clicking on the text. Skills with rating 0 will automatically default.
-- Below the attribute name on the left side is the permanent attribute value. Use the box on the right for temporary modifications of the value.
-- There is currently no way to increase an attribute and **not** have it affect the limit
-- You can also add skill specializations and other bonus from e.g. adept powers here
-- Clicking the **Active Skills** header will only show skills with rating greater than 0. 
+In the Skills tab you configure a character's Attributes and Skills, and trigger basic Tests using them.
+* The character's three Inherent Limits (plus Astral Limit for Awakened) show at the top. Hovering over the text shows a popup indicating where some adjustements may have come from.
+* Each of the attributes shows the calculated value (hovering over the large number shows how it's calculated). Special attributes are shown to the right and slightly below. Magic or Resonance will appear for Awakened or Emerged characters (configurable on the [Misc Tab](https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/wiki/Actor-Sheets#misc-tab)). Inherent Limits are automatically calculated from these values.
+  * The left field under the attribute is for the permanent value, though it may be ignored if certain Active Effects override it.
+  * The right field is for applying ad hoc temporary adjustments.
+  * Clicking on the text label will prompt for a roll.
+* Active Skills and Knowledge Skills can be entered here. The sheet will be prepopulated with the standard Active Skills, while there are no Knowledge Skills by default.
+  * Skills can be added to any of the categories by pressign the "+ Add" button. This will prompt for a Name, a sourcebook reference, the base value of the skill, any special bonuses (though Active Effects can do that, too), and any specializations. Active Skills also include a field for primary linked attribute, while Language and Knowledge Skills infer the appropriate attribute from the category they're entered under.
+  * Clicking the "Active Skills" header will only show skills with rating greater than 0. 
+  * Clicking on the name of a skill will prompt a roll. Clicking on the name of a specialization will include the extra two dice in the roll.
+    * SHIFT+Click will roll without prompting for details.
 
-## Gears Tab
-The gear tab contains all the character's equipment and ware. Clicking on a gear entry will reveal some stats about it. Clicking on the pencil icon will allow you to edit the details of the item.
+## Gear Tab
+The Gear Tab shows the character's Weapons, Ammo, Armor, Bioware, Cyberware, Device, Equipment, and Modification [Item objects](https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/wiki/Item-Sheets). These items all function as des Other types of Items are shown on other tabs.
+
+* A character's inventory can be divided into multiple locations - add new categories can be added with the "+ Add" button. Items can be assigned to a single category, though the "All" category is special. Items assigned to "All" will appear in all other categories.
+
+* Clicking an Item's name will expand the text, showing
+* The three ~~seashells~~ basic buttons are joined b
 
 Gear can be equipped to affect the character's stats (e.g. armor). To equip gear, click on small circle on the right of the quantity field. 
 - Equipped armor will add to the character's armor value.
