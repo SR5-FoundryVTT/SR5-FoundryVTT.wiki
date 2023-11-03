@@ -29,8 +29,10 @@ Most tabs on an Actor sheet can have embedded [Items](https://github.com/SR5-Fou
 
 ## Foundry Permissions
 Access to [Actor](https://foundryvtt.com/article/actors/) information in Foundry is controlled by ownership permissions.
-* **None** means the player cannot see the Actor in the sidebar at all and cannot view the Actor sheet.
-* **Limited** will allow a player to see the Actor in th
+* **None** means the user cannot see the Actor in the sidebar at all and cannot view the Actor sheet.
+* **Limited** will allow a userto see the Actor in the sidebar, the description from the [Bio Tab](https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/wiki/Actor-Sheets#bio-tab) and the Metatype set on the [Misc Tab](https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/wiki/Actor-Sheets#misc-tab).
+* **Observer** will let the user rsee the entire sheet, but change nothing.
+* **Owner** gives the user full control - GM users always count as Owner for everything.
 
 # Character Actor Sheets
 ## Header
