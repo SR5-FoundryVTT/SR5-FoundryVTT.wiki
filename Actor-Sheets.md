@@ -99,7 +99,7 @@ In the Bio tab features a text field for the character's description and is home
 ## Social Tab
 In the Social tab, you can manage the character's SIN, Lifestyles, and Contact [Embedded Items](https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/wiki/Actor-Sheets#embedded-items).
 
-# Effects Tab
+## Effects Tab
 The Effects tab is where you can control a character's [Active Effects](https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/wiki/Active-Effects). Effects shown here are collected from those inside [Embedded Items](https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/wiki/Actor-Sheets#embedded-items) as well as ones created here with the "+ Add" button.
 
 It has the same control buttons as Embedded Items, plus an enable/disable checkbox like the Gear tab provides.
