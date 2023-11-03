@@ -1,20 +1,25 @@
-The character sheet allows you to manage a character. It is divided in several sections which are described in detail below. The sheet calculates a lot of things automatically, however you are still able to override these statistics for total control (see [Active Effects](https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/wiki/Active-Effects) and the "Misc" tab description). 
+In Foundry, characters are represented by Actors. An Actor includes all the data relevant to that character. SR5 provides five different kinds of actors: Character, Spirit, Sprite, Vehicle/Drone, and IC. There is a sixth type, Critter, but it is primarily a legacy hold over; the Character type actor has all the same functionality and more.
 
-![Character-type Actor Sheet in SR5 14.1 under FVTT 10.312](https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/assets/21128724/c5860dd5-5909-4689-9577-17458330017b)
+The Actor sheet allows you to manage a character. It is divided in several sections which are described in detail below. The sheet calculates a lot of things automatically, however you are still able to override these statistics for total control (see [Active Effects](https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/wiki/Active-Effects) and the "Misc" tab description). 
 
-### General Tips
-Before we go into details about each section, here are some general tips for using the sheet.
-- Many text entries (attributes, skills, weapons, etc.) on an Actor sheet are clickable and will prompt to roll a Test. To learn more about tests, see the [Testing and Rolls section](https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/wiki/Testing-and-Rolls)
-- Icons are likewise clickable to perform a Test. If there's an icon but the Item does not have an associated Action (e.g. a SIN, a Lifestyle, some Qualities), it will instead post its description and other data to the chat for everyone to see. 
-- Reset a condition monitor or other similiar "counter" by right clicking on it. It doesn't have to be a filled in box, anywhere in the bar will do.
-- To quickly get a character's data in, check out the [Chummer character importer](https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/wiki/Chummer-Import)
-- To add predefined items, check out the [item compendium importer](https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/wiki/Item-Compendium-Import)
-- Double clicking the top bar will minimize the sheet. Useful if you have multiple characters to manage.
-- To add ad hoc dice pool modifiers without using [Active Effects](https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/wiki/Active-Effects), check the "Misc" tab.
+![Character-type Actor Sheet in SR5 v0.14.1 under FVTT v10.312](https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/assets/21128724/791b482f-df56-4a63-8257-d82c33aa032a)
 
-### Header
+# General Tips
+Before getting into details about each section of the Character Actor sheet, here are some general tips for using an Actor sheet. To learn more about tests, see the [Testing and Rolls section](https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/wiki/Testing-and-Rolls)
+* Many text-only entries (attributes and skills, etc.) on an Actor sheet are clickable and will prompt to roll a Test.
+  * SHIFT+Click will roll without prompting for details.
+  * CTRL+Click will post the description and other data to chat without rolling.
+* Entries with Icons behave the same way as text-only when you click on the icon, including SHIFT+Click and CTRL+Click. If there's no Action built-in (e.g. a SIN, a Lifestyle) or configured, clicking on an icon is the same as CTRL+Click - it shares the description to chat.
+* Reset a Condition Monitor or other similiar counter bar (Edge) by right clicking on it. It doesn't have to be a filled-in box, anywhere in the bar will do.
+* To quickly get a character's data in, check out the [Chummer character importer](https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/wiki/Chummer-Import)
+* To add predefined items from Chummer's raw XML datafiles, check out the [item compendium importer](https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/wiki/Item-Compendium-Import)
+* Double clicking the top bar will minimize the sheet. Useful if you have multiple characters to manage.
+* To add ad hoc dice pool modifiers without using [Active Effects](https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/wiki/Active-Effects), check the "Misc" tab.
+
+# Character Actor Sheets
+## Header
 The header section appears regardless of the tab selected and shows basic information about the character. All fields in this section (except the sprint bonus) are auto calculated from the characters stats and gear. 
-- Change the character's mugshot by clicking on the image.
+- Change the character's mugshot portrait by clicking on the image. Token artwork can be configured in "Prototype Token".
 - Enter the character's name to the right of the image.
 - The combat and spellcasting workflow can apply damage automatically, but you can also apply or remove damage manually by left clicking a box on the Physical or Stun. The Overflow track will appear when the Physical track is full. You can also right click anywhere on a track to clear it completely. Wound penalties will be automatically applied to appropriate Tests.
 - Perform Healing tests by clicking on the Physical or Stun labels.
@@ -25,21 +30,20 @@ The header section appears regardless of the tab selected and shows basic inform
 - Defense, Armor, and Damage Resistance Tests are available in a similar fashion, plus Drane or Fade if the character is set to Awakened or Emerged on the [Misc tab](https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/wiki/Character-Sheet#misc-tab).
 - The dice button in the middle will roll an ad hoc Test with arbitrary parameters.
 
-### Actions Tab
-In the actions tab, you can configure custom actions which are frequently coming up but not covered by the character sheet. 
-- After adding an action, click on the image in front of the entry to trigger them. 
-- You can add predefined actions from the compendium packs. 
-- You can drag and drop actions to your macro bar for quick access.
+## Actions Tab
+In the Actions tab, you can create and configure custom [Action Items](https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/wiki/Item-Sheets) for tasks that frequnetly come up but are not covered by other sections of the character sheet. 
+- After adding an Action Item (either by pressing "+ Add") or dragging it to a character from a Compendium or sidebar directory, click on the image in front of the entry to trigger them. 
+- You can also drag and drop Actions to your macro bar for quick access.
 
-### Skills tab
-In the skills tab you can roll attribute and skill tests. 
-- Do an attribute or skill test by clicking on the text. Skills with rating 0 will automatically default.
+## Skills tab
+In the Skills tab you can roll Attribute and Skill Tests. 
+- Clicking on the text will prompt for a roll. Do an attribute or skill test by clicking on the text. Skills with rating 0 will automatically default.
 - Below the attribute name on the left side is the permanent attribute value. Use the box on the right for temporary modifications of the value.
 - There is currently no way to increase an attribute and **not** have it affect the limit
 - You can also add skill specializations and other bonus from e.g. adept powers here
 - Clicking the **Active Skills** header will only show skills with rating greater than 0. 
 
-### Gears Tab
+## Gears Tab
 The gear tab contains all the character's equipment and ware. Clicking on a gear entry will reveal some stats about it. Clicking on the pencil icon will allow you to edit the details of the item.
 
 Gear can be equipped to affect the character's stats (e.g. armor). To equip gear, click on small circle on the right of the quantity field. 
@@ -47,19 +51,19 @@ Gear can be equipped to affect the character's stats (e.g. armor). To equip gear
 - Equipped devices will affect the character's matrix attributes and matrix condition monitor in the 'Matrix' tab. Make sure to equip only one device.
 - Equipped cyberware / bioware will affect the character's essence.
 
-#### Weapons and Ammo
+### Weapons and Ammo
 Weapons can receive modifications for recoil, precision and dice pool. These will be taken into account when you fire the weapon. You can also put ammo into a weapon. To put ammo into a weapon, drag and drop the ammo from the character's gear list to the opened weapon dialog. It will then appear under the Ammo tab. You can now use the ammo by selecting the small circle on the left. Ammo modifiers will automatically be applied to the character's tests.
 
 In order to fire a weapon, simply click on the icon on the left of the weapon name. If you selected a target on the canvas (right click on the target token as a player), it will trigger the firing workflow and lets the character's opponent roll the appropriate defense and soak tests. 
 
 You can drag and drop weapons to the macro bar for quick access.
 
-### Magic Tab
+## Magic Tab
 The magic tab allows you to manage adept powers and spells. It is only shown, when the character is set to "Awakened" in the "Misc" tab. 
 - Cast spells by clicking on the icon to the left of the spell text. 
 - Adapt powers often do not automatically influence the character's statistics. Use the modifiers in the "Misc" tab instead.
 
-### Matrix Tab
+## Matrix Tab
 The matrix tab shows the character's currently equipped matrix device, its condition monitor, matrix attributes and the available programs. If all data fields are empty, you first have to equip a device in the "Gear" tab. 
 - The available matrix attributes are pulled from the character's device statistics.
 - Activating "Hot Sim" changes the matrix initiative and adds a +2 to all matrix rolls.
@@ -69,16 +73,16 @@ The matrix tab shows the character's currently equipped matrix device, its condi
 - Pull typical matrix action like "Hack on the fly" from the compendium to the character's "Action" tab to speed up the game.
 - If you marked the character's character as "Emerged" on the "Misc" tab, you can manage the character's complex forms here.
 
-### Bio Tab
+## Bio Tab
 In the Bio tab you can manage the character's metatype, description and the positive / negative qualities. 
 - Changing the metatype has no affect on the sheet.
 - Qualities typically do not automatically influence the character's statistics. Use the modifiers in the "Misc" tab instead.
 - You can associate actions with the character's qualities, e.g. if they require certain tests (see action tab for more information). 
 
-### Social Tab
+## Social Tab
 In the Social tab, you can manage the character's SINs (including licenses), lifestyles and contacts.
 
-### Misc Tab
+## Misc Tab
 In the misc tab, you can import the character from chummer, manage the character's general character statistics and override modifiers.
 - The chummer import is described in the [chummer character importer](https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/wiki/Chummer-Import) section
 - Mark the character as Awakened or Emerged.
