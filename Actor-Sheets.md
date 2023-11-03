@@ -21,7 +21,7 @@ Most tabs on an Actor sheet can have embedded [Items](https://github.com/SR5-Fou
 * Clicking an Item's icon will prompt a Test using that item (if it has a Test configured), otherwise it behaves as CTRL+Click.
   * SHIFT-Click will trigger a roll without prompting for details.
   * CTRL-Click will send the items description and details to chat without rolling.
-* Clicking on an Items' name will show the description and data.
+* Clicking on an Item's name will expand and show the description and data.
 * These items can be altered in place via three small buttons to the right of the name.<br />![The Three Seashells in SR5 v0.14.1 under FVTT v10.312](https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/assets/21128724/6481493e-6bd6-4800-a2be-74af352e701f)
   * **Source** is the page-with-folded-corner button and opens the PDF or web reference embedded in the item.
   * **Edit** is the pencil-on-paper button, and does what you would expect.
