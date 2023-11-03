@@ -23,9 +23,9 @@ Most tabs on an Actor sheet can have embedded [Items](https://github.com/SR5-Fou
   * CTRL-Click will send the items description and details to chat without rolling.
 * Clicking on an Items' name will show the description and data.
 * These items can be altered in place via three small buttons to the right of the name.<br />![The Three Seashells in SR5 v0.14.1 under FVTT v10.312](https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/assets/21128724/6481493e-6bd6-4800-a2be-74af352e701f)
-  * The page-with-folded-corner opens the PDF or web reference embedded in the item.
-  * The pencil-on-paper edits the item.
-  * The trash-can deletes the item.
+  * **Source** is the page-with-folded-corner button and opens the PDF or web reference embedded in the item.
+  * **Edit** is the pencil-on-paper button, and does what you would expect.
+  * **Delete** is he trash-can button, and does what you'd expect, too.
 
 ## Foundry Permissions
 Access to [Actor](https://foundryvtt.com/article/actors/) information in Foundry is controlled by ownership permissions.
@@ -65,6 +65,7 @@ In the Skills tab you configure a character's Attributes and Skills, and trigger
   * Clicking the "Active Skills" header will only show skills with rating greater than 0. 
   * Clicking on the name of a skill will prompt a roll. Clicking on the name of a specialization will include the extra two dice in the roll.
     * SHIFT+Click will roll without prompting for details.
+  * While they are not [Embedded Items](https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/wiki/Actor-Sheets#embedded-items), Skills have the same three buttons. Note that Delete only hides default skills, but custom skills are gone if deleted.
 
 ## Gear Tab
 The Gear Tab shows the character's Weapons, Ammo, Armor, Bioware, Cyberware, Device, Equipment, and Modification [Item objects](https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/wiki/Item-Sheets). These items all function as other [Embedded Items](https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/wiki/Actor-Sheets#embedded-items) do, plus a few extra features unique to the Gear Tab.
@@ -96,12 +97,30 @@ The Matrix tab shows the character's currently equipped Device (from the Gear ta
 In the Bio tab features a text field for the character's description and is home to Quality-type [Embedded Items](https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/wiki/Actor-Sheets#embedded-items).
 
 ## Social Tab
-In the Social tab, you can manage the character's SINs (including licenses), lifestyles and contacts.
+In the Social tab, you can manage the character's SIN, Lifestyles, and Contact [Embedded Items](https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/wiki/Actor-Sheets#embedded-items).
+
+# Effects Tab
+The Effects tab is where you can control a character's [Active Effects](https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/wiki/Active-Effects). Effects shown here are collected from those inside [Embedded Items](https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/wiki/Actor-Sheets#embedded-items) as well as ones created here with the "+ Add" button.
+
+It has the same control buttons as Embedded Items, plus an enable/disable checkbox like the Gear tab provides.
+* Active Effects created here (i.e. character-level instead of item-level) won't have a source button.
+* **Inactive Effects** have been turned off and won't apply any of thier adjustments to the character.
+* **Persistent Effects** are active and thier adjustments will be applied, but have no duration configured.
+* **Temporary Effects** are active and have a duration configured. If the Active Effect has an icon, that icon will be displayed on the Actor's canvas Tokens.
 
 ## Misc Tab
-In the misc tab, you can import the character from chummer, manage the character's general character statistics and override modifiers.
-- The chummer import is described in the [chummer character importer](https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/wiki/Chummer-Import) section
-- Mark the character as Awakened or Emerged.
-- Select the attribute for drain resist test (will be used in combination with willpower for tests).
-- Add modifiers for various statistics like initiative, limits etc.
-- You can also mark a character as a 'Grunt'. Grunts only have a combined health track instead of a separate stun and physical track to make managing them during combat simpler for you.
+The Misc tab collects functions that don't fit in anywhere else.
+* You can access the [Chummer Character Import](https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/wiki/Chummer-Character-Import) here.
+* There are fields to record the characters' available Karma, total Career Karma, Notoriety, Public Awareness, and Street Cred. These fields are purely for display and have no mechanical impact.
+* **Awakened/Emerged** controls the configuration of the Matrix tab (if set to "Emerged") and the visbility of the Magic tab (if "Awakened").
+* **Full Defense Attribute** controls what attribute is added in the combat automation when Full Defense is used.
+* **Critter** controls the visibility of the "Critter Powers" tab.
+* **NPC** controls wether or not the "Grunt" option is available.
+  * If **Grunt** is enabled, the character has single Condition Monitor, which ever of the two is larger.
+* **Metatype**'s behavior depends on the configuration of the "NPC" option.
+  * If "NPC" is off, it has no immediate mechanical benefit.
+  * If "NPC" is on, it applies the basic metatype stat adjustments. This is useful for applying quick adjustments, assuming you enter all your NPCs as if they were human.
+* **Restore Default Skills** unhides any standard skills deleted from the Skills tab. Custom skills will not be restored; once they're deleted, they're gone.
+* **New Run Reset** clears the actor's Stun, Physical, and Matrix Condition monitors and restores it's Edge.
+* **Situational Modifers** displays the modifiers set at the scene level. They're read-only here.
+* **Modifiers** allows access to a large number of values that affect a character in play. Be aware that anything adjusted by an [Active Effect](https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/wiki/Active-Effects) cannot be modified here. The text fields may allow you to input changes, but they'll be ignored.
