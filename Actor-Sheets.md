@@ -21,10 +21,16 @@ Most tabs on an Actor sheet can have embedded [Items](https://github.com/SR5-Fou
 * Clicking an Item's icon will prompt a Test using that item (if it has a Test configured), otherwise it behaves as CTRL+Click.
   * SHIFT-Click will trigger a roll without prompting for details.
   * CTRL-Click will send the items description and details to chat without rolling.
+* Clicking on an Items' name will show the description and data.
 * These items can be altered in place via three small buttons to the right of the name.<br />![The Three Seashells in SR5 v0.14.1 under FVTT v10.312](https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/assets/21128724/6481493e-6bd6-4800-a2be-74af352e701f)
   * The page-with-folded-corner opens the PDF or web reference embedded in the item.
   * The pencil-on-paper edits the item.
   * The trash-can deletes the item.
+
+## Foundry Permissions
+Access to [Actor](https://foundryvtt.com/article/actors/) information in Foundry is controlled by ownership permissions.
+* **None** means the player cannot see the Actor in the sidebar at all and cannot view the Actor sheet.
+* **Limited** will allow a player to see the Actor in th
 
 # Character Actor Sheets
 ## Header
@@ -59,45 +65,33 @@ In the Skills tab you configure a character's Attributes and Skills, and trigger
     * SHIFT+Click will roll without prompting for details.
 
 ## Gear Tab
-The Gear Tab shows the character's Weapons, Ammo, Armor, Bioware, Cyberware, Device, Equipment, and Modification [Item objects](https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/wiki/Item-Sheets). These items all function as des Other types of Items are shown on other tabs.
+The Gear Tab shows the character's Weapons, Ammo, Armor, Bioware, Cyberware, Device, Equipment, and Modification [Item objects](https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/wiki/Item-Sheets). These items all function as other [Embedded Items](https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/wiki/Actor-Sheets#embedded-items) do, plus a few extra features unique to the Gear Tab.
 
-* A character's inventory can be divided into multiple locations - add new categories can be added with the "+ Add" button. Items can be assigned to a single category, though the "All" category is special. Items assigned to "All" will appear in all other categories.
+A character's inventory can be divided into multiple inventory locations. New locations can be added with the "+ Add" button. This can be used to organize a characters possessions. You could have one for things left in a particular vehicle or lifestyle home. You could arrange equipment by usage such as one bundle for walking-around-town and a different one for full tactical assaults. Each item can only be assigned to one inventory location, though items assigned to "All" will appear in all other locations. "All" is good for things like implants that a character will have no matter how they're kitted out.
 
-* Clicking an Item's name will expand the text, showing
-* The three ~~seashells~~ basic buttons are joined b
+* The three ~~seashells~~ [buttons](https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/wiki/Actor-Sheets#embedded-items) are joined by two additional buttons.<br />![image](https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/assets/21128724/52b13c8a-8e69-4c18-a8a8-bfad02de1370)
+  * The circular button controls wether an item is equiped. For many item types, it does nothing at this time. Most importantly, it does not have any effect on wether or not an item's Active Effects are applied.
+    * For Weapons, it impacts the Reach used in Melee Defense Tests
+    * For Armor, in impacts Damage Resistance Tests.
+    * For Bioware and Cyberware, only equipped items impact the character's Essence rating.
+    * For Devices, only one can be activated and it affects the stats shown on the [Matrix Tab](https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/wiki/Actor-Sheets#matrix-tab).
+  * The double-arrow button is used to assign Items to an inventory location as described above.
 
-Gear can be equipped to affect the character's stats (e.g. armor). To equip gear, click on small circle on the right of the quantity field. 
-- Equipped armor will add to the character's armor value.
-- Equipped devices will affect the character's matrix attributes and matrix condition monitor in the 'Matrix' tab. Make sure to equip only one device.
-- Equipped cyberware / bioware will affect the character's essence.
-
-### Weapons and Ammo
-Weapons can receive modifications for recoil, precision and dice pool. These will be taken into account when you fire the weapon. You can also put ammo into a weapon. To put ammo into a weapon, drag and drop the ammo from the character's gear list to the opened weapon dialog. It will then appear under the Ammo tab. You can now use the ammo by selecting the small circle on the left. Ammo modifiers will automatically be applied to the character's tests.
-
-In order to fire a weapon, simply click on the icon on the left of the weapon name. If you selected a target on the canvas (right click on the target token as a player), it will trigger the firing workflow and lets the character's opponent roll the appropriate defense and soak tests. 
-
-You can drag and drop weapons to the macro bar for quick access.
+## Critter Powers Tab
+If the character is flagged as a Critter on the Misc Tab, this tab appears. Any Critter Power [Embedded Items](https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/wiki/Actor-Sheets#embedded-items) the character has appear and can be controlled from here.
 
 ## Magic Tab
-The magic tab allows you to manage adept powers and spells. It is only shown, when the character is set to "Awakened" in the "Misc" tab. 
-- Cast spells by clicking on the icon to the left of the spell text. 
-- Adapt powers often do not automatically influence the character's statistics. Use the modifiers in the "Misc" tab instead.
+The Magic tab functions much like the Gear Tab, but for Adept Power, Spell, and Summoning [Embedded Items](https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/wiki/Actor-Sheets#embedded-items). It only appears for characters with Awakened/Emerged set to "Awakened" on the Misc Tab. Unlike the Gear Tab, none of these item types impact the character directly - see [Active Effects](https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/wiki/Active-Effects) for how to make things affect the character.
 
 ## Matrix Tab
-The matrix tab shows the character's currently equipped matrix device, its condition monitor, matrix attributes and the available programs. If all data fields are empty, you first have to equip a device in the "Gear" tab. 
-- The available matrix attributes are pulled from the character's device statistics.
-- Activating "Hot Sim" changes the matrix initiative and adds a +2 to all matrix rolls.
-- Activating "Running Silent" adds a -2 to matrix rolls. 
-- Rolls are considered matrix roll if their limit is based on a matrix attribute.
-- Changing the active programs has currently no effect on the tests.
-- Pull typical matrix action like "Hack on the fly" from the compendium to the character's "Action" tab to speed up the game.
-- If you marked the character's character as "Emerged" on the "Misc" tab, you can manage the character's complex forms here.
+The Matrix tab shows the character's currently equipped Device (from the Gear tab), its Matrix Condition Monitor, Matrix attributes and the available Program Items. If the character is set to Emerged on the Misc Tab, it shows Complex Form and Compliation items instead of Programs.
+* The matrix attribute array is pulled from the character's device statistics. If the Device is configured as a cyberdeck, the attributes can be shuffled around.
+* Activating "Hot Sim" changes the character's matrix initiative and adds a +2 to all Matrix Tests - anything using a matrix attribute as the limit.
+* Activating "Running Silent" applies a -2 to all Matrix Tests - anything using a matrix attribute as the limit.
+* Changing the active programs has currently no effect on the tests.
 
 ## Bio Tab
-In the Bio tab you can manage the character's metatype, description and the positive / negative qualities. 
-- Changing the metatype has no affect on the sheet.
-- Qualities typically do not automatically influence the character's statistics. Use the modifiers in the "Misc" tab instead.
-- You can associate actions with the character's qualities, e.g. if they require certain tests (see action tab for more information). 
+In the Bio tab features a text field for the character's description and is home to Quality-type [Embedded Items](https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/wiki/Actor-Sheets#embedded-items).
 
 ## Social Tab
 In the Social tab, you can manage the character's SINs (including licenses), lifestyles and contacts.
