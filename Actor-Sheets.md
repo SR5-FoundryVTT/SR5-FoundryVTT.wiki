@@ -19,24 +19,25 @@ Before getting into details about each section of the Character Actor sheet, her
 # Character Actor Sheets
 ## Header
 The header section appears regardless of the tab selected and shows basic information about the character. All fields in this section (except the sprint bonus) are auto calculated from the characters stats and gear. 
-- Change the character's mugshot portrait by clicking on the image. Token artwork can be configured in "Prototype Token".
-- Enter the character's name to the right of the image.
-- The combat and spellcasting workflow can apply damage automatically, but you can also apply or remove damage manually by left clicking a box on the Physical or Stun. The Overflow track will appear when the Physical track is full. You can also right click anywhere on a track to clear it completely. Wound penalties will be automatically applied to appropriate Tests.
-- Perform Healing tests by clicking on the Physical or Stun labels.
-- Movement shows walking and running rates, calculated from Agility, along with a field to enter how many extra meters each hit from Sprinting provides.
-- Select the character's Initiative mode &mdash; Meatspace, Matrix, or Astral &mdash; on the right side. Initiative is automatically rolled for each Combatant at the start of each Combat Round. (Combatants introduced in the middle of a round can be rolled manually.) Activating the round checkbox will apply the Blitz Edge action and roll 5d6, though the Edge will not be deducted automatically.
-- Edge can be manually spent by clicking the boxes of the tracker. Clicking the label will make an Edge Test.
-- Common Attribute-Only Tests (e.g. Composure, Judge Intentions, etc.) can be prompted by clicking on the text label.
-- Defense, Armor, and Damage Resistance Tests are available in a similar fashion, plus Drane or Fade if the character is set to Awakened or Emerged on the [Misc tab](https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/wiki/Character-Sheet#misc-tab).
-- The dice button in the middle will roll an ad hoc Test with arbitrary parameters.
+* Change the character's mugshot portrait by clicking on the image. Token artwork can be configured in "Prototype Token".
+* Enter the character's name to the right of the image.
+* The combat and spellcasting workflow can apply damage automatically, but you can also apply or remove damage manually by left clicking a box on the Physical or Stun. The Overflow track will appear when the Physical track is full. You can also right click anywhere on a track to clear it completely. Wound penalties will be automatically applied to appropriate Tests.
+* Perform Healing tests by clicking on the Physical or Stun labels.
+* Movement shows walking and running rates, calculated from Agility, along with a field to enter how many extra meters each hit from Sprinting provides.
+* Select the character's Initiative mode &mdash; Meatspace, Matrix, or Astral &mdash; on the right side. Initiative is automatically rolled for each Combatant at the start of each Combat Round. (Combatants introduced in the middle of a round can be rolled manually.) Activating the round checkbox will apply the Blitz Edge action and roll 5d6, though the Edge will not be deducted automatically.
+* Edge can be manually spent by clicking the boxes of the tracker. Clicking the label will make an Edge Test.
+* Common Attribute-Only Tests (e.g. Composure, Judge Intentions, etc.) can be prompted by clicking on the text label.
+* Defense, Armor, and Damage Resistance Tests are available in a similar fashion, plus Drane or Fade if the character is set to Awakened or Emerged on the [Misc tab](https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/wiki/Character-Sheet#misc-tab).
+* The dice button in the middle will roll an ad hoc Test with arbitrary parameters.
 
 ## Actions Tab
 In the Actions tab, you can create and configure custom [Action Items](https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/wiki/Item-Sheets) for tasks that frequnetly come up but are not covered by other sections of the character sheet. 
 - After adding an Action Item (either by pressing "+ Add") or dragging it to a character from a Compendium or sidebar directory, click on the image in front of the entry to trigger them. 
 - You can also drag and drop Actions to your macro bar for quick access.
 
-## Skills tab
-In the Skills tab you can roll Attribute and Skill Tests. 
+## Skills Tab
+In the Skills tab you can roll Attribute Tests and Skill Tests.
+- The character's three Inherent Limits (plus Astral Limit for Awakened) show at the top. Hovering the
 - Clicking on the text will prompt for a roll. Do an attribute or skill test by clicking on the text. Skills with rating 0 will automatically default.
 - Below the attribute name on the left side is the permanent attribute value. Use the box on the right for temporary modifications of the value.
 - There is currently no way to increase an attribute and **not** have it affect the limit
