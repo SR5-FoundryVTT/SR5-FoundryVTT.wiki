@@ -2,7 +2,7 @@ In Foundry, characters are represented by Actors. An Actor includes all the data
 
 The Actor sheet allows you to manage a character. It is divided in several sections which are described in detail below. The sheet calculates a lot of things automatically, however you are still able to override these statistics for total control (see [Active Effects](https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/wiki/Active-Effects) and the "Misc" tab description). 
 
-![Character-type Actor Sheet in SR5 v0.14.1 under FVTT v10.312](https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/assets/21128724/791b482f-df56-4a63-8257-d82c33aa032a)
+![Character-type Actor Sheet in SR5 v0.14.1 under FVTT v10.312](https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/assets/21128724/791b482f-df56-4a63-8257-d82c33aa032a)<br /><sup>A Character-type Actor Sheet in SR5 v0.14.1 under FVTT v10.312. Ignore the English/Native/12-ranks thing, that's just the author of this page abusing the system to record things there isn't a better way to do yet.</sup>
 
 # General Tips
 Before getting into details about each section of the Character Actor sheet, here are some general tips for using an Actor sheet. To learn more about tests, see the [Testing and Rolls section](https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/wiki/Testing-and-Rolls)
