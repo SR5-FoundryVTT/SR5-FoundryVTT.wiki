@@ -25,7 +25,7 @@ Most tabs on an Actor sheet can have embedded [Items](https://github.com/SR5-Fou
 * These items can be altered in place via three small buttons to the right of the name.<br />![The Three Seashells in SR5 v0.14.1 under FVTT v10.312](https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/assets/21128724/6481493e-6bd6-4800-a2be-74af352e701f)
   * **Source** is the page-with-folded-corner button and opens the PDF or web reference embedded in the item.
   * **Edit** is the pencil-on-paper button, and does what you would expect.
-  * **Delete** is he trash-can button, and does what you'd expect, too.
+  * **Delete** is the trash-can button, and does what you'd expect, too.
 
 ## Foundry Permissions
 Access to [Actor](https://foundryvtt.com/article/actors/) information in Foundry is controlled by ownership permissions.
