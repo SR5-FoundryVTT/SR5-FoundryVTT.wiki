@@ -44,7 +44,7 @@ The header section appears regardless of the tab selected and shows basic inform
 * Movement shows walking and running rates, calculated from Agility, along with a field to enter how many extra meters each hit from Sprinting provides.
 * Select the character's Initiative mode &mdash; Meatspace, Matrix, or Astral &mdash; on the right side. Initiative is automatically rolled for each Combatant at the start of each Combat Round. (Combatants introduced in the middle of a round can be rolled manually.) Activating the round checkbox will apply the Blitz Edge action and roll 5d6, though the Edge will not be deducted automatically.
 * Edge can be manually spent by clicking the boxes of the tracker. Clicking the label will make an Edge Test.
-* Common Attribute-Only Tests (e.g. Composure, Judge Intentions, etc.) can be prompted by clicking on the text label.
+* Common Attribute-Only Tests (e.g. Composure, Judge Intentions, etc.) can be prompted by clicking on the text label. You can find these action items in the General Actions compendium, should you want to use them as actions or macros.
 * Defense, Armor, and Damage Resistance Tests are available in a similar fashion, plus Drain or Fade if the character is set to Awakened or Emerged on the [Misc tab](https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/wiki/Character-Sheet#misc-tab).
 * The dice button in the middle will roll an ad hoc Test with arbitrary parameters.
 
