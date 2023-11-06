@@ -34,7 +34,7 @@ Access to [Actor](https://foundryvtt.com/article/actors/) information in Foundry
 * **Observer** will let the user see the entire sheet, but change nothing.
 * **Owner** gives the user full control - GM users always count as Owner for everything.
 
-# Character Actor Sheets
+# Character Actor Sheet
 The Character Actor Sheet will be the most commonly used Actor sheet and provides flexibility for a variety of character types. See the [Misc Tab](https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/wiki/Actor-Sheets#misc-tab) for how to configure it for Awakened or Emerged Characters, plus those with Critter Powers.
 ## Header
 The header section appears regardless of the tab selected and shows basic information about the character. All fields in this section (except the sprint bonus) are auto calculated from the characters stats and gear. 
@@ -85,7 +85,7 @@ A character's inventory can be divided into multiple inventory locations. New lo
 If the character is flagged as a Critter on the Misc Tab, this tab appears. Any Critter Power [Embedded Items](https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/wiki/Actor-Sheets#embedded-items) the character has appear and can be controlled from here.
 
 ## Magic Tab
-The Magic tab functions much like the Gear Tab, but for Adept Power, Spell, and Summoning [Embedded Items](https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/wiki/Actor-Sheets#embedded-items). It only appears for characters with Awakened/Emerged set to "Awakened" on the Misc Tab. Unlike the Gear Tab, none of these item types impact the character directly - see [Active Effects](https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/wiki/Active-Effects) for how to make things affect the character.
+The Magic tab functions much like the Gear Tab, but for Adept Power, Spell, Ritual, and Summoning [Embedded Items](https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/wiki/Actor-Sheets#embedded-items). It only appears for characters with Awakened/Emerged set to "Awakened" on the Misc Tab. Unlike the Gear Tab, none of these item types impact the character directly - see [Active Effects](https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/wiki/Active-Effects) for how to make things affect the character.
 
 ## Matrix Tab
 The Matrix tab shows the character's currently equipped Device (from the Gear tab), its Matrix Condition Monitor, Matrix attributes and the available Program Items. If the character is set to Emerged on the Misc Tab, it shows Complex Form and Compliation items instead of Programs.
@@ -125,3 +125,22 @@ The Misc tab collects functions that don't fit in anywhere else.
 * **New Run Reset** clears the character's Stun, Physical, and Matrix Condition monitors and restores it's Edge.
 * **Situational Modifers** displays the modifiers set at the scene level. They're read-only here.
 * **Modifiers** allows access to a large number of values that affect a character in play. Be aware that anything adjusted by an [Active Effect](https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/wiki/Active-Effects) cannot be modified here. The text fields may allow you to input changes, but they'll be ignored.
+
+# Spirit Actor Sheet
+ <!-- Screen captures pending resolution of https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/issues/897 -->
+The spirit actor sheet functions a lot like the [Character Actor Sheet](https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/wiki/Actor-Sheets#character-actor-sheet) with a few extra features and extra limitations specific to summoned spirits. Note that it is not designed to work with exceptional/unique spirits, like Free Spirits or Ally Spirits. Those will be better served by the regular Character Actor Sheet.
+* **Actions Tab** - No changes from the Character Actor Sheet.
+* **Skills Tab**
+  * The Knowledge Skill section is replaced with the Spirit Configuration.
+    * The **Summoner **is assigned and tracked through the Summoning Item workflow.
+    * **Type** and **Force** contribute to calculating the spirits Attributes and Active Skill ratings.
+    * There's a checkbox to record if the spirit is **Bound** or not.
+  * Instead of showing an Edge tracker, spirits have a field for tracking Services in the same place.
+* **Gear Tab** was present and worked as normal before v0.15.x, should hopefully be restored at some point ([Issue #898](https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/issues/898)).
+* **Matrix Tab** is not included, as spirits can't read screens, access AR, or access VR.
+* **Critter Powers Tab** is always shown.
+* **Spells Tab** are always shown, but only has a place for spells.
+* **Bio Tab** - No changes from the Character Actor Sheet.
+* **Social Tab** - Not included.
+* **Effects Tab** - No changes from the Character Actor Sheet.
+* **Misc Tab** - Doesn't have as many options as the Character Actor Sheet, but functions fundamentally the same.
