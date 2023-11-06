@@ -1,6 +1,6 @@
 In Foundry, characters are represented by Actors. An Actor includes all the data relevant to that character. SR5 provides five different kinds of actors: Character, Spirit, Sprite, Vehicle/Drone, and IC. There is a sixth type, Critter, but it is primarily a legacy hold over; the Character type Actor has all the same functionality and more.
 
-The Actor sheet allows you to manage a character. It is divided in several sections which are described in detail below. The sheet calculates a lot of things automatically, however you are still able to override these statistics for total control (see [Active Effects](https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/wiki/Active-Effects) and the "Misc" tab description). 
+The Actor sheet allows you to manage a character. It is divided in several sections which are described in detail below. The sheet calculates a lot of things automatically, however you are still able to override these statistics for total control. See [Active Effects](https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/wiki/Active-Effects) and the [Misc Tab](https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/wiki/Actor-Sheets#misc-tab).
 
 ![Character-type Actor Sheet in SR5 v0.14.1 under FVTT v10.312](https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/assets/21128724/791b482f-df56-4a63-8257-d82c33aa032a)<br /><sup>A Character-type Actor Sheet in SR5 v0.14.1 under FVTT v10.312. Ignore the English/Native/12-ranks thing, that's just the author of this page abusing the system to record things there isn't a better way to do yet.</sup>
 
@@ -14,7 +14,7 @@ Before getting into details about each section of the Character Actor sheet, her
 * To quickly get a character's data in, check out the [Chummer character importer](https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/wiki/Chummer-Import)
 * To add predefined items from Chummer's raw XML datafiles, check out the [item compendium importer](https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/wiki/Item-Compendium-Import)
 * Double clicking the top bar will minimize the sheet. Useful if you have multiple characters to manage.
-* To add ad hoc dice pool modifiers without using [Active Effects](https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/wiki/Active-Effects), check the "Misc" tab.
+* To add ad hoc dice pool modifiers without using [Active Effects](https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/wiki/Active-Effects), check the [Misc Tab](https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/wiki/Actor-Sheets#misc-tab).
 
 ## Embedded Items
 Most tabs on an Actor sheet can have embedded [Items](https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/wiki/Item-Sheets). These Items function in generally similar ways.
