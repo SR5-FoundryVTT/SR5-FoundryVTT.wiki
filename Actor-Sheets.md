@@ -35,6 +35,7 @@ Access to [Actor](https://foundryvtt.com/article/actors/) information in Foundry
 * **Owner** gives the user full control - GM users always count as Owner for everything.
 
 # Character Actor Sheets
+The Character Actor Sheet will be the most commonly used Actor sheet and provides flexibility for a variety of character types. See the [Misc Tab](https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/wiki/Actor-Sheets#misc-tab) for how to configure it for Awakened or Emerged Characters, plus those with Critter Powers.
 ## Header
 The header section appears regardless of the tab selected and shows basic information about the character. All fields in this section (except the sprint bonus) are auto calculated from the characters stats and gear. 
 * Change the character's mugshot portrait by clicking on the image. Token artwork can be configured in "Prototype Token".
