@@ -147,7 +147,7 @@ The spirit actor sheet functions a lot like the [Character Actor Sheet](https://
 * **Misc Tab** - Doesn't have as many options as the Character Actor Sheet, but functions fundamentally the same.
 
 # Vehicle Actor Sheet
-![Spirit-type Actor Sheet in SR5 v0.14.1 under FVTT v10.312](https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/assets/21128724/1180cabb-188b-4364-813d-783978418821)
+![Spirit-type Actor Sheet in SR5 v0.14.1 under FVTT v10.312](https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/assets/21128724/34291b0b-60cc-42d0-bbd7-e611c7b2d44c)
 
 The Vehicle Actor sheet is a lot like the [Character Actor Sheet](https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/wiki/Actor-Sheets#character-actor-sheet), too.
 * **Header** - Has vehicle-specific basic tests, instead of the character-specific ones.
