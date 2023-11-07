@@ -127,20 +127,41 @@ The Misc tab collects functions that don't fit in anywhere else.
 * **Modifiers** allows access to a large number of values that affect a character in play. Be aware that anything adjusted by an [Active Effect](https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/wiki/Active-Effects) cannot be modified here. The text fields may allow you to input changes, but they'll be ignored.
 
 # Spirit Actor Sheet
- <!-- Screen captures pending resolution of https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/issues/897 -->
+![Spirit-type Actor Sheet in SR5 v0.14.1 under FVTT v10.312](https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/assets/21128724/cbeaeda1-c751-436b-b19c-f0eebc5e42b0)
+
 The spirit actor sheet functions a lot like the [Character Actor Sheet](https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/wiki/Actor-Sheets#character-actor-sheet) with a few extra features and extra limitations specific to summoned spirits. Note that it is not designed to work with exceptional/unique spirits, like Free Spirits or Ally Spirits. Those will be better served by the regular Character Actor Sheet.
+* **Header** -  Instead of showing an Edge tracker, spirits have a field for tracking Services in the same place.
 * **Actions Tab** - No changes from the Character Actor Sheet.
 * **Skills Tab**
   * The Knowledge Skill section is replaced with the Spirit Configuration.
-    * The **Summoner **is assigned and tracked through the Summoning Item workflow.
+    * The **Summoner** is assigned and tracked through the Summoning Item workflow.
     * **Type** and **Force** contribute to calculating the spirits Attributes and Active Skill ratings.
     * There's a checkbox to record if the spirit is **Bound** or not.
-  * Instead of showing an Edge tracker, spirits have a field for tracking Services in the same place.
 * **Gear Tab** was present and worked as normal before v0.15.x, should hopefully be restored at some point ([Issue #898](https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/issues/898)).
 * **Matrix Tab** is not included, as spirits can't read screens, access AR, or access VR.
 * **Critter Powers Tab** is always shown.
 * **Spells Tab** are always shown, but only has a place for spells.
 * **Bio Tab** - No changes from the Character Actor Sheet.
+* **Social Tab** - Not included.
+* **Effects Tab** - No changes from the Character Actor Sheet.
+* **Misc Tab** - Doesn't have as many options as the Character Actor Sheet, but functions fundamentally the same.
+
+# Vehicle Actor Sheet
+![Spirit-type Actor Sheet in SR5 v0.14.1 under FVTT v10.312](https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/assets/21128724/b3816898-8d23-4ebe-b25f-a46ab67e7696)
+
+The Vehicle Actor sheet is a lot like the [Character Actor Sheet](https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/wiki/Actor-Sheets#character-actor-sheet), too.
+* **Header** - Has vehicle-specific basic tests, instead of the character-specific ones.
+* **Actions Tab** - No changes from the Character Actor Sheet.
+* **Vehicle Tab** replaces the **Skills Tab** and includes the vehicle's primary stats. The Special Attributes and Knowledge Skill sections are replaced with Vehicle Configuration.
+  * The **Driver** can be assigned by dragging-and-dropping an actor from the sidebar. This is currently only for display purposes.
+  * **Type**, **Control Mode**, and **Chase Environment** are likewise display-only fields with no mechanical impact.
+  * **Is Drone** controls wether the vehicle's condition track has six base boxes or twelve.
+    * **Is Off Road** controls wether the vehicle's regular or Off Road handling and speed are shown. This _does_ impact which value is used in Action items and other tests that reference those two vehicle attributes.
+  * There is a section for indicating what PAN the vehicle is part of, but it is non-functional at this time.
+* **Gear Tab** - No changes from the Character Actor Sheet.
+* **Matrix Tab** - Functions much like the Character Actor, just without an option to set hotsim because vehicles and drones don't get that benefit.
+* **Spells Tab** - Not shown, as vehicles can't be Awakened.
+* **Description Tab** - Replaces the Bio Tab, and only has a single text entry field.
 * **Social Tab** - Not included.
 * **Effects Tab** - No changes from the Character Actor Sheet.
 * **Misc Tab** - Doesn't have as many options as the Character Actor Sheet, but functions fundamentally the same.
