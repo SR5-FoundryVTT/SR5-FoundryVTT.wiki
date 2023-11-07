@@ -165,3 +165,13 @@ The Vehicle Actor sheet is a lot like the [Character Actor Sheet](https://github
 * **Social Tab** - Not included.
 * **Effects Tab** - No changes from the Character Actor Sheet.
 * **Misc Tab** - Doesn't have as many options as the Character Actor Sheet, but functions fundamentally the same.
+
+# Sprite Actor Sheet
+The sprite actor sheet is significantly different, and somewhat simpler than the previous actor sheets. Only the tabs that exist will be addressed.
+* **Header** - Has a place to track services.
+* **Actions** - No changes from the Character Actor Sheet.
+* **Skills** - Has a field to select the Type of Sprite and enter the Level. Much like the Spirit Actor Sheet, it automatically calculates the Spirite's skills from the Level.
+* *Sprite Powers** - Does what it says on the tin.
+* **Description Tab** - Replaces the Bio Tab, and only has a single text entry field.
+* **Effects Tab** - No changes from the Character Actor Sheet.
+* **Misc Tab** - Doesn't have as many options as the Character Actor Sheet, but functions fundamentally the same.
