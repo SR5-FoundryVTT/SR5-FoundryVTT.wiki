@@ -28,14 +28,3 @@ For new languages without any existing translations you can either overwrite an 
 
 ## Development
 Check the README-DEV.md for a quick guide for sr5e system developement.
-
-## Undocumented features
-These are working features that aren't documented and / or not very visible in game.
-
-- ammo reloading and how it affects ammo on items (and not on characters)
-- How to use hosts
-- How to use IC
-- How to add matrix marks using actions / manualy
-- Targeting tokens on attack actions
-- Settings and what they do in detail
-- How to use actions and alter test default skill/attribute values
