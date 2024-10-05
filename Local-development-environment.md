@@ -1,4 +1,3 @@
-## General development
 The main development workflow uses a build system using npm and gulp with Github pull requests required for changes made. Should you have issues while setting it up, please web search first.
 
 Shadowrun5e uses Typescript, npm with gulp and git.
@@ -27,7 +26,7 @@ The resulting application used for FoundryVTT will only use contents in `/dist`.
 ## Linking the dev and system folder
 It's helpful, but not strictly necessary, to place your development folder separate from the FoundryVTT system folder as a system update will overwrite your development folder otherwise. This can be done with linking the two. For both options to work, the shadowrun5e system can't be installed in your local Foundry.
 
-### Option A: gulp link 
+### Option A: gulp link
 For the `gulp link` command to work, you need to include the following file as _foundryconfig.json_ directly underneath your development shadowrun5e system directory.
 `{
   "dataPath": "C:\\Users\\<addYourUserHere>\\AppData\\Local\\FoundryVTT\\",
@@ -53,3 +52,12 @@ The relevant commands are:
  * `npm run lint:errors`: Run the linter, outputting only errors
  * `npm run lint:errors:fix`: Run the linter, fixing all errors it can auto-fix and outputting the rest
  * `npm run prettier`: Run prettier, auto-formatting your changeset
+
+## Unittesting
+There is unit testing support using the FVTT Quench module. It's encouraged to do some unit testing where possible but it's not mandatory. Rule modules should always contain some testing, while flow modules are encouraged to have some. Any application layers don't need testing. See the structure section for some broad overview over different layers / modules. 
+
+Afterwards open a terminal (cmd.exe on Windows) with administrative permissions ([see here for help](https://www.howtogeek.com/194041/how-to-open-the-command-prompt-as-administrator-in-windows-8.1/)):
+* `cd <the_cloned_fork_directory>`
+* `gulp link` (should this fail, remove the existing shadowrun5e system or check for administrative permissions)
+
+You should see a success message and a little arrow symbol on the shadowrun5e folder within the FoundryVTT _Data/systems_ directory. Now you can use the Gulp watch-Task as described above. This needs to be repeated after each Shadowrun5eVTT system update.
