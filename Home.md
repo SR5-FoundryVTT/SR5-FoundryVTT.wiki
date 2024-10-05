@@ -5,5 +5,6 @@ This wiki is for technical details and documentation for system devs only.
 For new developers:
 - https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/wiki/Local-development-environment
 - https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/wiki/Releases-and-Branching
+
 For techical details around the system: 
 - https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/wiki/System-Architecture
