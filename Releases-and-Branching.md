@@ -18,6 +18,6 @@ The `system.json` version on git is only necessary for the legacy `VersionMigrat
 
 # Branches
 
-To allow for bug fix releases while having developement for new features create a `release/0.0.0`-branch and merge new features into that while bug fixes can be merged directly into `master` and released from that.
+To allow for bug fix releases while having developement for new features create a `release/0.0.0`-branch and merge new features into that while bug fixes can be merged directly into `master`.
 
 Pull requests can based on `master` or `release/0.0.0`, depending on what they contain.
