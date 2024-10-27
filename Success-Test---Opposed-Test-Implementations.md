@@ -32,8 +32,11 @@ The general design of testing implementations in the system is meant to be data 
 
 ![grafik](https://github.com/user-attachments/assets/eee0f425-455d-4055-a126-a56334e687b1)
 
+## Test Registry and Modules
+Modules can register their own test implementations. For a complete example check this boilerplate module: https://github.com/taMiF/sr5-workshop/tree/main 
 
-## Values and Pool Calculation
+- How to create a custom test: https://github.com/taMiF/sr5-workshop/blob/main/src/tests/CustomTest.mjs
+- How to register a custom test: https://github.com/taMiF/sr5-workshop/blob/e80e97aeef302091e6bee184a44cacf1c1a87614/src/utils/tests.mjs#L28
 
 ## Issues and future developement
 * Test data is stored in chat message flags, making long running tests both difficult to access later on and their data can be lost when the message is deleted
