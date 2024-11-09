@@ -2,6 +2,9 @@ If you want to know how to use the system as a GM/player: http://sr5-foundryvtt.
 
 This wiki is for technical details and documentation for system devs only.
 
+For macro developers:
+- https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/wiki/System-API
+
 For new developers:
 - https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/wiki/Local-development-environment
 - https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/wiki/Releases-and-Branching
