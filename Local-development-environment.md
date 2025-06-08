@@ -3,7 +3,7 @@ The main development workflow uses a build system using npm and gulp with Github
 Shadowrun5e uses Typescript, npm with gulp and git.
 
 You'll have to install node.js and git: 
-* Node v18: [https://nodejs.org/download/release/v18.18.2/node-v18.18.2-x64.msi](https://nodejs.org/download/release/v18.18.2/node-v18.18.2-x64.msi)
+* [https://nodejs.org/en](https://nodejs.org/en)
 * [https://git-scm.com/download/](https://git-scm.com/download/)
 
 In order for your local Foundry to use your dev environment, you either have to clone into the <foundryData>/Data/systems/shadowrun5e folder or (prefered) link your dev environment folder with it. Linking will prevent a FoundryVTT system update overwriting it.
