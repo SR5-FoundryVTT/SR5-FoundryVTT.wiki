@@ -1,3 +1,7 @@
+# Dev
+- By default only few developers will have full Contributor level access to the SR5-Foundry main repo
+- If you want to contribute, please create your own fork, keep that's fork `master` branch up to date and work on branches on that fork. Once ready, create a pull request to the main repo.
+
 # Releases
 
 Releases follow this general strategy:
