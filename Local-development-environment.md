@@ -6,8 +6,6 @@ You'll have to install node.js and git:
 * [https://nodejs.org/en](https://nodejs.org/en)
 * [https://git-scm.com/download/](https://git-scm.com/download/)
 
-In order for your local Foundry to use your dev environment, you either have to clone into the <foundryData>/Data/systems/shadowrun5e folder or (prefered) link your dev environment folder with it. Linking will prevent a FoundryVTT system update overwriting it.
-
 Follow these steps using your terminal (cmd.exe on Windows):
 * `npm install --global gulp-cli`
 * Follow this manual on how to work with a Github forking and cloning, git branches and Github pull requests ([https://opensource.com/article/19/7/create-pull-request-github](https://opensource.com/article/19/7/create-pull-request-github))
@@ -26,19 +24,19 @@ The resulting application used for FoundryVTT will only use contents in `/dist`.
 ## Linking the dev and system folder
 It's helpful, but not strictly necessary, to place your development folder separate from the FoundryVTT system folder as a system update will overwrite your development folder otherwise. This can be done with linking the two. For both options to work, the shadowrun5e system can't be installed in your local Foundry.
 
-### Option A: gulp link
+### Option A: (Windows) mklink
+Instead of using the built in `gulp link` command, you can also execute this from within your `cmd` or `Windows Terminal`:
+`mklink /D "C:\Users\<yourUser>\AppData\Local\FoundryVTT\Data\systems\shadowrun5e" "<yourClonedRepoPath>"`
+
+<yourClonedRepoPath> must be the cloned repository that includes the `dist` folder within it.
+
+### Option B: gulp link
 For the `gulp link` command to work, you need to include the following file as _foundryconfig.json_ directly underneath your development shadowrun5e system directory.
 `{
   "dataPath": "C:\\Users\\<addYourUserHere>\\AppData\\Local\\FoundryVTT\\",
   "linkTargetDirName": "shadowrun5e"
 }
 `
-
-### Option B: (Windows) mklink
-Instead of using the built in `gulp link` command, you can also execute this from within your `cmd` or `Windows Terminal`:
-`mklink /D "C:\Users\<yourUser>\AppData\Local\FoundryVTT\Data\systems\shadowrun5e" "<yourClonedRepoPath>"`
-
-<yourClonedRepoPath> must be the cloned repository that includes the `dist` folder within it.
 
 ## ESLint / Prettier
 
