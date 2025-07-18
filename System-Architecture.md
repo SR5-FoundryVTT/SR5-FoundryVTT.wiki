@@ -2,30 +2,55 @@
 A broad overview of the different areas of the shadowrun5e system. For more explanations around system specific concepts see `System Concepts`.
 ## Folder structure
 Everything needed to execute the system within foundry must live under 
-* `/dist`
-FoundryVTT compendium packs are used as is:
-- `/packs`
-Data that needs to be copied into `/dist` as is during build:
-* `/public`
-Source code 
-- `/src`
+- `/dist` Build artifacts for releases
+- `/packs` FoundryVTT compendium packs are used as is
+- `/public` Data that needs to be copied on build into `/dist` as is
+- `/src` Source code
+
+The system source code is structured into these folders:
+- `/src/css` All scss source files before build. These will be compiled into `/dist/bundle.css` during build.
+- `/src/module` System code. See later section for more details.
+- `/src/templates` All hbs / html handlebarjs template files. These will be moved into `/dist/templates` during build.
+- `/src/unittests` All Quench (FoundryVTT module) unittests. See `quench.ts` for it's entry point.
+
+The system code is structured into these sub-folders:
+- `/src/module` top level files involved into bootstrapping the system.
+- `/src/module/actor` All files directly related to the Actor documents
+- `/src/module/item` All files directly related to the Item documents
+- `/src/module/effect` All files directly related to the ActiveEffect documents
+- `/src/module/rolls` All files directly related to the Roll class
+- `/src/module/settings` All files directly related registering and handling settings
+- `/src/module/token` All files directly related to the Token documents
+- `/src/module/tours` Handling around FoundryVTT tours
+
+- `/src/module/types` All TypeScript types of the system
+- `/src/module/apps` All applications outside of document sheets
+- `/src/module/flows` flows that aren´t connected to specific document types. This connects different Foundry and rule layers
+- `/src/module/rules` SR5e rule separation layer. This should contain as little as possible foundry data
+- `/src/module/handlebars` Handlebar helpers and template management
+- `/src/module/data` Handling around creating and storing 'data'
+- `/src/module/migrator` Custom migration handling outside of FoundryVTT DataModel migration
+- `/src/module/storage` Systems handling around storing data globaly, outside of document data
+- `/src/module/tests` All files directly related to success test handling and SuccessTest implementations
+- `/src/module/utils` System helpers and util functions shared across the project
+- `/src/module/vision` All files directly related to FoundryVTT vision modes
+
+- `/src/utils` General project utilities, outside of system code needs
 
 ## Translations
 The FoundryVTT language config files used by Foundry will be at `/dist/lang/<language>/config.json`. The `/dist` directory does only exist on releases and changes made here to language files won't be accepted into the GitHub repository. Instead, use `/public/lang/<language>/config.json` as these are copied over to `/dist/lang` when running `gulp build` or `gulp watch`.
 
 In order to get your translation changes to the `/public` language files into the system, you'll have to create a GitHub pull request against the systems `master`/`main` branch. 
 
-## Separation
+## Separation between Foundry, system and rules
 More and more parts of the system move to separate modules organized into these broad layers:
 All following folder reference are relative to src\module\*
-* Rules layer. Shouldn't contain any references to Foundry objects. At best system objects should be used (like a PartsList)
+* **Rules** layer. Shouldn't contain any references to Foundry objects. At best system objects should be used (like a PartsList)
   These live in the rules\ folder
-* Flow layer. Should use the rules modules to introduce an order of operations for them and collect and output information. This will contain Foundry objects. These live in item\flows and actor\flows.
+* **Flow** layer. Should use the rules modules to introduce an order of operations for them and collect and output information. This will contain Foundry objects. These live in item\flows and actor\flows.
 * Application layer. Handle interface operations. Dialogs. Application windows. Chat Message creation and so forth.
-* Tests layer. Whenever any Shadowrun test is implemented it should extend the SuccessTest class. All tests live in the tests\ folder. See `Test Implementation` for more details.
+* **Tests** layer. Whenever any Shadowrun test is implemented it should extend the SuccessTest class. All tests live in the tests\ folder. See `Test Implementation` for more details.
 
-Additional separations are made for
-* Initial data generation of items or template partials
 # System Concepts
 General concepts as used in the shadowrun5e system.
 ## Test implementation (Success Test)
