@@ -114,7 +114,7 @@ Active Effects can target specific test implementations. In this case, the effec
 In general this should be used sparingly and is mostly a technical way of addressing tests. Instead, try using action categories. If you're missing an action category, inform us on our Discord channel on the FoundryVTT server or, better, the GitHub issues.
 
 #### Categories
-Tests and actions can have categories. These are used to give tests a set of labels, allowing them to be targeted by an Active Effect.
+Tests and actions can have categories. These are used to give tests a set of labels, allowing them to be targeted by an Active Effect or for specific rules.
 
 Typical use cases would be:
 - matrix => a matrix action
