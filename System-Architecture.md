@@ -40,17 +40,18 @@ The system code is structured into these sub-folders:
 ## Separation between Foundry, system and rules
 More and more parts of the system move to separate modules organized into these broad layers:
 All following folder reference are relative to src\module\*
-**Rules** layer. 
+
+### Rules layer
 Implement the actual Shadowrun 5e rules, with as little knowledge as possible about system and Foundry methodology. This is done for testability and decoupling of Foundry in general.
 
-**Flow** layer. A flow should contain grouped methods around a specific feature or category of features. Use document and rule modules to actually implement functionality. This is done to better separate features from another that would otherwise live on giant document classes.
+### Flow layer
+A flow should contain grouped methods around a specific feature or category of features. Use document and rule modules to actually implement functionality. This is done to better separate features from another that would otherwise live on giant document classes.
 
-**Documents layer**. 
+### Documents layer 
 Provide the system Foundry API. Use flows, rules, sheets/applications and DataModels to provide functionality between Foundry classes. If possible, these should contain mostly method entry points while using flows to provide functionality.  
 
-**Tests** layer. 
-Whenever any Shadowrun test is implemented it should extend the SuccessTest class. All tests live in the tests\ folder. See `Test Implementation` for more details.
-
+### Tests layer
+Whenever any Shadowrun test is implemented it should extend the SuccessTest class. See `Test Implementation` for more details.
 
 # System Concepts
 General concepts as used in the shadowrun5e system.
