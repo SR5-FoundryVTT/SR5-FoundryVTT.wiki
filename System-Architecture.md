@@ -47,12 +47,14 @@ More and more parts of the system move to separate modules organized into these 
 All following folder reference are relative to src\module\*
 * **Rules** layer. Shouldn't contain any references to Foundry objects. At best system objects should be used (like a PartsList)
   These live in the rules\ folder
-* **Flow** layer. Should use the rules modules to introduce an order of operations for them and collect and output information. This will contain Foundry objects. These live in item\flows and actor\flows.
-* Application layer. Handle interface operations. Dialogs. Application windows. Chat Message creation and so forth.
+* **Flow** layer. A flow should contain grouped methods around a specific feature or category of features. Use documents and rule modules to organize functionality.
+* **Documents**. Provide the Foundry API. Use flows, rules, sheets/applications and DataModels to connect functionality. If possible, these should contain mostly method entry points with most functionally grouped into flows to avoid giant classes.  
 * **Tests** layer. Whenever any Shadowrun test is implemented it should extend the SuccessTest class. All tests live in the tests\ folder. See `Test Implementation` for more details.
+
 
 # System Concepts
 General concepts as used in the shadowrun5e system.
+
 ## Test implementation (Success Test)
 The shadowrun5e system implements Shadowrun 5e Success Tests as implementations of the `SuccessTest` class. These implementations are connected to items containing `action` segments. An `action` segment defines values and implementations to use for all tests related to that action.
 
@@ -138,6 +140,3 @@ This allows GMs to define broad situation modifiers for all actors on a specific
 
 Examples for these are environmental, noise and recoil.
 These modifiers can also be used to apply rules that need to recalculate between tests or combat turns or other changing events outside of an actors context or data preparation.
-
-## Actions
-Any item can contain the action template allowing it to cast it as a Shadowrun 5e success test.
