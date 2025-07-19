@@ -37,19 +37,19 @@ The system code is structured into these sub-folders:
 
 - `/src/utils` General project utilities, outside of system code needs
 
-## Translations
-The FoundryVTT language config files used by Foundry will be at `/dist/lang/<language>/config.json`. The `/dist` directory does only exist on releases and changes made here to language files won't be accepted into the GitHub repository. Instead, use `/public/lang/<language>/config.json` as these are copied over to `/dist/lang` when running `gulp build` or `gulp watch`.
-
-In order to get your translation changes to the `/public` language files into the system, you'll have to create a GitHub pull request against the systems `master`/`main` branch. 
-
 ## Separation between Foundry, system and rules
 More and more parts of the system move to separate modules organized into these broad layers:
 All following folder reference are relative to src\module\*
-* **Rules** layer. Shouldn't contain any references to Foundry objects. At best system objects should be used (like a PartsList)
-  These live in the rules\ folder
-* **Flow** layer. A flow should contain grouped methods around a specific feature or category of features. Use documents and rule modules to organize functionality.
-* **Documents**. Provide the Foundry API. Use flows, rules, sheets/applications and DataModels to connect functionality. If possible, these should contain mostly method entry points with most functionally grouped into flows to avoid giant classes.  
-* **Tests** layer. Whenever any Shadowrun test is implemented it should extend the SuccessTest class. All tests live in the tests\ folder. See `Test Implementation` for more details.
+**Rules** layer. 
+Implement the actual Shadowrun 5e rules, with as little knowledge as possible about system and Foundry methodology. This is done for testability and decoupling of Foundry in general.
+
+**Flow** layer. A flow should contain grouped methods around a specific feature or category of features. Use document and rule modules to actually implement functionality. This is done to better separate features from another that would otherwise live on giant document classes.
+
+**Documents layer**. 
+Provide the system Foundry API. Use flows, rules, sheets/applications and DataModels to provide functionality between Foundry classes. If possible, these should contain mostly method entry points while using flows to provide functionality.  
+
+**Tests** layer. 
+Whenever any Shadowrun test is implemented it should extend the SuccessTest class. All tests live in the tests\ folder. See `Test Implementation` for more details.
 
 
 # System Concepts
