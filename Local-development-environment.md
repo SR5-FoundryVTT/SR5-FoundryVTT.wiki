@@ -22,10 +22,9 @@ There are multiple gulp tasks available to help development:
 The resulting application used for FoundryVTT will only use contents in `/dist`.
 
 ## Linking the dev and system folder
-It's helpful, but not strictly necessary, to place your development folder separate from the FoundryVTT system folder as a system update will overwrite your development folder otherwise. This can be done with linking the two. For both options to work, the shadowrun5e system can't be installed in your local Foundry.
+It's helpful, but not strictly necessary, to place your development folder separate from the FoundryVTT system folder as a system update will overwrite your development folder otherwise. This can be done with linking the two. The shadowrun5e system can't be installed in your local Foundry before linking.
 
-### Option A: (Windows) mklink
-Instead of using the built in `gulp link` command, you can also execute this from within your `cmd` or `Windows Terminal`:
+Execute this in your Windows terminal:
 `mklink /D "C:\Users\<yourUser>\AppData\Local\FoundryVTT\Data\systems\shadowrun5e" "<yourClonedRepoPath>"`
 
 <yourClonedRepoPath> must be the cloned repository that includes the `dist` folder within it.
