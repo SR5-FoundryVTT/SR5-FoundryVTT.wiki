@@ -30,14 +30,6 @@ Instead of using the built in `gulp link` command, you can also execute this fro
 
 <yourClonedRepoPath> must be the cloned repository that includes the `dist` folder within it.
 
-### Option B: gulp link
-For the `gulp link` command to work, you need to include the following file as _foundryconfig.json_ directly underneath your development shadowrun5e system directory.
-`{
-  "dataPath": "C:\\Users\\<addYourUserHere>\\AppData\\Local\\FoundryVTT\\",
-  "linkTargetDirName": "shadowrun5e"
-}
-`
-
 ## ESLint / Prettier
 
 This project uses ESLint and Prettier to enforce code style and formatting.
